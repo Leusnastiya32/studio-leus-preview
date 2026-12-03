@@ -1,0 +1,1 @@
+import{t as e}from"./gsap.Dm7UF3sG.js";if(!matchMedia(`(prefers-reduced-motion: reduce)`).matches){let t=[...document.querySelectorAll(`.shot .chip`)].map((t,n)=>e.to(t,{y:n%2?8:-8,duration:2.6+n*.5,repeat:-1,yoyo:!0,ease:`sine.inOut`,paused:!0}));new IntersectionObserver(([e])=>t.forEach(t=>t.paused(!e.isIntersecting))).observe(document.querySelector(`.shot`))}
