@@ -1163,10 +1163,12 @@ body.v3 .th.pbase{display:none}
   body.v3 .stub,body.v3 .drop,body.v3 .bus{z-index:1}
   body.v3 .tile::before{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:rgba(255,255,255,.35);transition:background .3s,box-shadow .3s}
   body.v3 .tile:nth-child(odd)::before{left:-14px}
-  body.v3 .tile:nth-child(even)::before{right:-14px}
+  body.v3 .tile:nth-child(even)::before{left:auto;right:-14px}
   body.v3 .tile.sel::before{background:#fff;box-shadow:0 0 14px 3px var(--pink)}
   body.v3 .build{margin-top:76px}
 }
+/* v38: стрелки не закрывают подписи в примере монтажа */
+@media (max-width:860px){.mkey{justify-content:center}}
 </style>
 </head>
 <body class="v3">
@@ -1354,7 +1356,7 @@ body.v3 .th.pbase{display:none}
   <div class="sheet s2" id="poll"><span class="num">2 / 4</span><h3>Три дня в подарок</h3><p>Нажмите на день, и он откроется.</p><button type="button" class="opt" style="--w:100%"><i></i>1 января<em>открыто</em></button><button type="button" class="opt" style="--w:100%"><i></i>2 января<em>открыто</em></button><button type="button" class="opt" style="--w:100%"><i></i>3 января<em>открыто</em></button></div>
   <div class="sheet s3"><span class="num">3 / 4</span><h3>Что внутри</h3><p>Дерево и подсказка на каждый день</p><p>Описание каждого месяца</p><p>Практики на весь год</p></div>
   <div class="sheet s4"><span class="num">4 / 4</span><h3>Полная версия</h3><p>Все дни, месяцы и практики открываются после оплаты.</p><a class="pill" href="https://julialeus.ru/drevoskop2027/" target="_blank" rel="noopener">Открыть календарь</a></div>
-</div><div class="keys"><button type="button" id="flip">Следующий слайд</button></div></div></div><p class="cap">Презентация: слайды для выступления или интерактивные, где зритель сам нажимает. Пример сделан по настоящему календарю «Древоскоп 2027». Нажмите на день.</p></div></div>
+</div><div class="keys"><button type="button" id="flip">Следующий слайд</button></div></div><p class="cap">Презентация: слайды для выступления или интерактивные, где зритель сам нажимает. Пример сделан по настоящему календарю «Древоскоп 2027». Нажмите на день.</p></div></div>
         </div>
         <div class="cta"><a class="btn" href="#contact" data-want="Видео и презентации">Хочу видео</a></div>
       </div>
