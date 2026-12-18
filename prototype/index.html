@@ -1169,6 +1169,98 @@ body.v3 .th.pbase{display:none}
 }
 /* v38: стрелки не закрывают подписи в примере монтажа */
 @media (max-width:860px){.mkey{justify-content:center}}
+
+/* ===== v39: по итогам критики ===== */
+body,body.v3{padding-bottom:0!important}
+#preview{scroll-margin-top:28vh}
+.ways{grid-template-columns:repeat(2,1fr)}
+.terms{margin:14px 0 0;font-size:17px;line-height:1.45;color:#fff}
+.calc-g{margin:18px 0 2px;font:600 17px var(--display);color:var(--coral)}
+.calc-g:first-child{margin-top:4px}
+.more-btn{display:none}
+@media (max-width:860px){
+  .ways{grid-template-columns:1fr}
+  #float:not([hidden]){display:flex!important;position:fixed;left:16px;right:16px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;justify-content:center;min-height:54px;box-shadow:0 14px 28px -12px rgba(0,0,0,.8)}
+  .more-btn{display:block;width:100%;min-height:48px;margin-top:18px;border-radius:30px;border:1px solid var(--edge);background:var(--glass);color:#fff;font:500 16px var(--display)}
+  .band.folded .about-it,.band.folded .kinds,.band.folded .cap{display:none}
+  .band .cta{margin-top:14px}
+}
+
+/* ===== v40: компактные услуги и профессии на телефоне ===== */
+.now-row{display:none}
+.bopen{display:none}
+.kind b{line-height:1.2}
+@media (max-width:860px){
+  .band,.band:nth-of-type(even){padding-block:14px}
+  .band>.wrap{padding:16px 14px}
+  .band .cols{display:flex;flex-direction:column;gap:12px}
+  .band .demo{order:-2;width:100%}
+  .band .now-row{order:-1;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+  .now-name{font:500 15px var(--display);color:#ffc9ad}
+  .now-row .tour-btn{min-height:44px}
+  .band .tour-bar{display:none}
+  .band .pic{display:none}
+  .band h2{font-size:28px;margin-bottom:6px}
+  .band .ask{margin-bottom:0}
+  .band .about-it{margin-top:10px}
+  .band .kinds{gap:8px;margin-top:14px}
+  .band .kind{display:flex;align-items:center;min-height:46px;padding:8px 12px;border-radius:14px;font-size:0}
+  .band .kind b{font-size:15px;line-height:1.2}
+  /* телефоны в примерах чуть меньше, остальные примеры в полный размер: общая высота без пустот и прыжков */
+  .band .smp{gap:12px}
+  .band .smp:has(.ph2){zoom:.76}
+  #bot .smp[data-k="1"]{zoom:.62}
+  .band .smp:has(.ph2) .cap{zoom:1.3}
+  .band .stage,#bot .stage{min-height:372px;place-items:center}
+  .band.folded .stage,#bot.folded .stage{height:372px}
+  .mtrack{height:200px}
+  #site .smp[data-k="5"]{zoom:.84}
+  #video .smp[data-k="1"]>:first-child{min-height:300px;aspect-ratio:auto;width:100%;box-sizing:border-box}
+  .bopen{display:block;padding:15px 12px;text-align:center;font:600 15px var(--display);color:#fff;background:#2a1d5c}
+  .more-btn{min-height:44px;margin-top:12px}
+  .band .cta{margin-top:10px}
+  .pf-sky:not(.picked){height:272px}
+  #pf-sky{scroll-margin-top:96px}
+}
+
+/* ===== v41: самолётик перед профессиями, карточка бота как остальные ===== */
+.cans .wrap>.prof{margin-top:104px}
+.vkweb{display:grid;grid-template-columns:22% 1fr;grid-template-rows:minmax(0,1fr);width:100%;aspect-ratio:16/10;overflow:hidden;background:#fff;color:#1c1440;text-align:left}
+.vk-side{display:flex;flex-direction:column;gap:7px;padding:9px 7px;background:#eef1f6;border-right:1px solid #dde2ec}
+.vk-side i{height:18px;border-radius:9px;background:#d5dbe8}
+.vk-side i.on{background:#6b8fd6}
+.vk-main{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden}
+.vk-main>b{padding:7px 10px;font:600 11px var(--display);border-bottom:1px solid #e4e8f1}
+.vk-main .chat{flex:1;justify-content:flex-end;padding:8px 10px;gap:5px;font-size:10px;background:#f7f8fb}
+.vk-main .chat i{max-width:74%;padding:5px 8px}
+.work .vk-main .chat{padding-right:30%;overflow:hidden}
+.work .vk-side{min-height:0;overflow:hidden}
+.work .mobile .chat{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;border-radius:0;box-sizing:border-box;justify-content:flex-start;padding:18px 6px;background:#f1ecfb;font-size:10px}
+
+/* ===== v42: картинка услуги фоном на телефоне ===== */
+@media (max-width:860px){
+  #site.band>.wrap{background:linear-gradient(180deg,#1c1245 0,#1c1245 calc(100% - 420px),rgba(28,18,69,.74) calc(100% - 230px),rgba(28,18,69,.62) 100%),url(img/v5/site.webp) center bottom/100% auto no-repeat,#1c1245}
+  #bot.band>.wrap{background:linear-gradient(180deg,#1c1245 0,#1c1245 calc(100% - 420px),rgba(28,18,69,.74) calc(100% - 230px),rgba(28,18,69,.62) 100%),url(img/v5/bot.webp) center bottom/100% auto no-repeat,#1c1245}
+  #video.band>.wrap{background:linear-gradient(180deg,#1c1245 0,#1c1245 calc(100% - 420px),rgba(28,18,69,.74) calc(100% - 230px),rgba(28,18,69,.62) 100%),url(img/v5/video.webp) center bottom/100% auto no-repeat,#1c1245}
+  #product.band>.wrap{background:linear-gradient(180deg,#1c1245 0,#1c1245 calc(100% - 420px),rgba(28,18,69,.74) calc(100% - 230px),rgba(28,18,69,.62) 100%),url(img/v5/product.webp) center bottom/100% auto no-repeat,#1c1245}
+  .band h2,.band .ask{text-shadow:0 2px 12px rgba(12,6,36,.9)}
+  .band .more-btn{background:rgba(28,18,69,.62)}
+  .band .kind:not(.on){background:rgba(28,18,69,.78)}
+}
+
+/* ===== v43: на компьютере картинка услуги фоном со стороны текста ===== */
+@media (min-width:861px){
+  .band .pic{display:none}
+  .band>.wrap{position:relative;isolation:isolate}
+  .band>.wrap::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:0;width:60%;border-radius:inherit;background:center/cover no-repeat;opacity:.34;-webkit-mask-image:linear-gradient(90deg,#000 50%,transparent);mask-image:linear-gradient(90deg,#000 50%,transparent)}
+  .band:nth-of-type(even)>.wrap::before{left:auto;right:0;-webkit-mask-image:linear-gradient(270deg,#000 50%,transparent);mask-image:linear-gradient(270deg,#000 50%,transparent)}
+  .band .copy h2,.band .copy .ask{text-shadow:0 2px 14px rgba(12,6,36,.9)}
+  .band .kind:not(.on){background:rgba(28,18,69,.66)}
+  #site.band>.wrap::before{background-image:url(img/v5/site.webp)}
+  #bot.band>.wrap::before{background-image:url(img/v5/bot.webp)}
+  #video.band>.wrap::before{background-image:url(img/v5/video.webp)}
+  #product.band>.wrap::before{background-image:url(img/v5/product.webp)}
+}
 </style>
 </head>
 <body class="v3">
@@ -1235,7 +1327,7 @@ body.v3 .th.pbase{display:none}
     <div class="tw" id="tw">
       <i class="rail" aria-hidden="true"></i><i class="rail-on" aria-hidden="true"></i>
       <nav class="tiles" id="tiles" aria-label="Направления">
-        <a class="tile" href="#site" data-want="Сайты"><img src="img/v5/site.webp" alt=""><b>Сайты</b><span>лендинг, таплинк, кабинет ученика</span><i class="chk" aria-hidden="true"><svg><use href="#i-check"/></svg></i></a>
+        <a class="tile" href="#site" data-want="Сайты"><img src="img/v5/site.webp" alt=""><b>Сайты</b><span>лендинг, таплинк, личный кабинет</span><i class="chk" aria-hidden="true"><svg><use href="#i-check"/></svg></i></a>
         <a class="tile" href="#bot" data-want="Боты и автоматизация"><img src="img/v5/bot.webp" alt=""><b>Боты и автоматизация</b><span>отвечают, записывают, рассылают</span><i class="chk" aria-hidden="true"><svg><use href="#i-check"/></svg></i></a>
         <a class="tile" href="#video" data-want="Видео и презентации"><img src="img/v5/video.webp" alt=""><b>Видео и презентации</b><span>о вас, о продукте и в уроках</span><i class="chk" aria-hidden="true"><svg><use href="#i-check"/></svg></i></a>
         <a class="tile" href="#product" data-want="Продукты из ваших знаний"><img src="img/v5/product.webp" alt=""><b>Продукты из ваших знаний</b><span>журнал, календарь, тетрадь, курс</span><i class="chk" aria-hidden="true"><svg><use href="#i-check"/></svg></i></a>
@@ -1263,9 +1355,9 @@ body.v3 .th.pbase{display:none}
         <div class="copy">
           <img class="pic" src="img/v5/site.webp" width="220" height="220" alt="" loading="lazy">
           <h2>Сайты</h2>
-          <p class="ask">Чтобы людям было где про вас узнать и куда записаться.</p>
+          <p class="ask">Здесь о вас узнают и записываются.</p>
           <p class="about-it">Сделаю сайт с нуля или обновлю старый. Помогу с адресом сайта и местом, где он будет жить, всё настрою и проверю, чтобы сайт открывался, принимал заявки и оплату. Нажмите на вид сайта, чтобы увидеть, как он выглядит.</p>
-          <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Лендинг</b>одна страница про услугу или курс</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Таплинк</b>все ваши ссылки на одной странице</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Сайт из нескольких страниц</b>у каждого раздела своя страница</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Кабинет ученика и учителя</b>уроки и успехи в одном месте</button></li><li><button type="button" class="kind" role="tab" data-k="4"><b>Редизайн</b>новый вид и тексты старого сайта</button></li><li><button type="button" class="kind" role="tab" data-k="5"><b>Настройка и запуск</b>адрес, заявки и оплата</button></li></ul>
+          <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Лендинг</b>одна страница про услугу или курс</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Таплинк</b>все ваши ссылки на одной странице</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Многостраничный сайт</b>у каждого раздела своя страница</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Личный кабинет</b>для учеников и для вас</button></li><li><button type="button" class="kind" role="tab" data-k="4"><b>Редизайн</b>новый вид и тексты старого сайта</button></li><li><button type="button" class="kind" role="tab" data-k="5"><b>Настройка и запуск</b>адрес, заявки и оплата</button></li></ul>
         </div>
         <div class="demo stage"><div class="smp on" data-k="0" data-total="0"><div class="ph2"><div class="scr"><div class="lp">
   <div class="lp-hero"><small>Школа вокала</small><b>Уроки вокала для взрослых</b><span class="lp-btn">Записаться</span></div>
@@ -1291,11 +1383,11 @@ body.v3 .th.pbase{display:none}
   <div class="bbar"><span></span><span></span><span></span><em>julialeus.ru</em></div>
   <div class="bnav"><i style="--i:0">Главная</i><i style="--i:1">Обо мне</i><i style="--i:2">Мастерская</i><i style="--i:3">Каталог</i></div>
   <div class="bshots"><img style="--i:0" src="img/v4/julia.webp" alt=""><img style="--i:1" src="img/v6/obo.webp" alt=""><img style="--i:2" src="img/v4/masterskaya.webp" alt=""><img style="--i:3" src="img/v7/catalog.webp" alt=""></div>
-</a><p class="cap">Сайт из нескольких страниц: главная, обо мне, мастерская и каталог курсов, у каждого раздела своя страница. Это настоящий сайт Юлии Леус. Нажмите, чтобы открыть.</p></div><div class="smp" data-k="3" data-total="0"><div class="card-box">
+<span class="bopen">Открыть настоящий сайт</span></a><p class="cap">Многостраничный сайт: главная, обо мне, мастерская и каталог курсов, у каждого раздела своя страница. Это настоящий сайт Юлии Леус. Нажмите, чтобы открыть.</p></div><div class="smp" data-k="3" data-total="0"><div class="card-box">
   <div class="tabs"><button type="button" aria-pressed="true" data-room="pupil">Ученик</button><button type="button" aria-pressed="false" data-room="teacher">Учитель</button></div>
   <div data-pane="pupil"><div class="row">Дыхание<svg><use href="#i-check"/></svg></div><div class="row">Опора звука<svg><use href="#i-check"/></svg></div><div class="row">Высокие ноты<span>впереди</span></div><div class="row">Первая песня<span>впереди</span></div></div>
   <div data-pane="teacher" hidden><div class="row">Ольга<span class="bar" style="--w:50%"></span></div><div class="row">Игорь<span class="bar" style="--w:75%"></span></div><div class="row">Анна<span class="bar" style="--w:25%"></span></div><div class="row">Добавить урок<span>+</span></div></div>
-</div><p class="cap">Кабинет: закрытая страница курса. Ученик видит свои уроки, учитель видит, кто на каком остановился. Нажмите на вкладки.</p></div><div class="smp" data-k="4" data-total="0"><div class="compare" id="compare">
+</div><p class="cap">Личный кабинет: закрытая страница курса. Ученик видит свои уроки, учитель видит, кто на каком остановился. Нажмите на вкладки.</p></div><div class="smp" data-k="4" data-total="0"><div class="compare" id="compare">
   <div class="side old"><h4>★ ДОБРО ПОЖАЛОВАТЬ НА САЙТ ШКОЛЫ ВОКАЛА ★</h4><u>Главная</u><u>О нас</u><u>Новости</u><u>Статьи</u><u>Фотоальбом</u><u>Гостевая</u><u>Прочее</u><div>ВНИМАНИЕ! Расписание на 2019 год смотрите в разделе «Новости» или «Прочее».</div><p>Уважаемые посетители! Наша школа рада приветствовать вас на страницах нашего интернет-ресурса. Здесь вы найдёте множество информации о вокальном искусстве, его истории и развитии.</p><p>По вопросам записи обращайтесь по телефону, указанному в разделе «Контакты».</p></div>
   <div class="side new"><h4>Уроки вокала для взрослых</h4><img src="img/v3/card2.jpg" alt="" loading="lazy"><span>Занятия и расписание</span><span>О преподавателе</span><span>Записаться</span></div>
   <span class="tag was">Было</span><span class="tag now">Стало</span>
@@ -1368,7 +1460,7 @@ body.v3 .th.pbase{display:none}
         <div class="copy">
           <img class="pic" src="img/v5/product.webp" width="220" height="220" alt="" loading="lazy">
           <h2>Продукты из ваших знаний</h2>
-          <p class="ask">Чтобы из того, что вы знаете, получалось то, что можно продавать.</p>
+          <p class="ask">Продавайте то, что знаете и умеете.</p>
           <p class="about-it">Подскажу, какой продукт собрать из ваших знаний, и оформлю его. Человек платит, ему приходит письмо со ссылкой, и продукт открывается на телефоне. Делаете один раз, продаёте многим. Нажмите на продукт, чтобы увидеть, как он выглядит.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Журнал или календарь</b>электронный, на телефоне</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Рабочая тетрадь</b>для клиентов и учеников</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Урок или курс</b>в записи, по порядку</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Оплата и письмо</b>человек платит, получает ссылку</button></li></ul>
         </div>
@@ -1439,8 +1531,9 @@ body.v3 .th.pbase{display:none}
       <button type="button" class="btn" data-open="d-calc">Рассчитать стоимость проекта</button>
     </div>
     <p class="warn">Цены ориентировочные: итоговая стоимость может меняться в зависимости от сложности работы.</p>
+    <p class="terms">Сначала черновик, оплата после того, как вам всё понравится. Срок от нескольких часов до 7 дней.</p>
     <div class="acc" id="acc"></div>
-    <div class="host-note"><b>Домен и хостинг оплачиваются отдельно.</b> Их покупает и оплачивает клиент напрямую сервису. В прайсе указана только моя работа по подключению сайта. Платные сервисы и подписки, которые нужны проекту, тоже оплачиваются отдельно.</div>
+    <div class="host-note"><b>Домен и хостинг оплачиваются отдельно.</b> Их покупает и оплачивает клиент напрямую сервису. В прайсе указана только моя работа.</div>
   </div>
 </section>
 
@@ -1473,9 +1566,10 @@ body.v3 .th.pbase{display:none}
     <p class="preview" id="preview" aria-live="polite"></p>
     <div class="ways">
       <a class="way" id="way-tg" data-way="Telegram" href="https://t.me/ANASTASIYA_LEUS" target="_blank" rel="noopener noreferrer"><svg><use href="#i-tg"/></svg>Telegram</a>
-      <button type="button" class="way" data-way="MAX"><svg><use href="#i-msg"/></svg>MAX</button>
+      <!-- MAX вернуть, когда будет ссылка: <button type="button" class="way" data-way="MAX"><svg><use href="#i-msg"/></svg>MAX</button> -->
       <a class="way" id="way-vk" data-way="ВКонтакте" href="https://vk.me/leusa" target="_blank" rel="noopener noreferrer"><svg><use href="#i-vk"/></svg>ВКонтакте</a>
     </div>
+    <p class="terms">Сначала черновик, оплата после того, как вам всё понравится. Срок от нескольких часов до 7 дней.</p>
     <p class="status-line" id="status" role="status"></p>
   </div>
 </section>
@@ -1491,15 +1585,12 @@ body.v3 .th.pbase{display:none}
       <a href="https://www.instagram.com/leus_anastasiya/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
       <a href="mailto:anastasiya6335@mail.ru" aria-label="Электронная почта"><svg><use href="#i-mail"/></svg></a>
     </div>
-    <div class="legal">
-      <button type="button" data-doc="Политика обработки персональных данных">Политика обработки данных</button>
-      <button type="button" data-doc="Согласие на обработку персональных данных">Согласие на обработку данных</button>
-    </div>
+    <!-- Ссылки на политику и согласие вернуть, когда будут тексты документов -->
   </div>
   <p class="giant" id="giant" aria-label="Studio Leus">STUDIO LEUS</p>
 </footer>
 
-<a class="btn float" id="float" href="#contact" hidden>Обсудить проект</a>
+<a class="btn float" id="float" href="#contact" hidden>Написать мне</a>
 
 <dialog id="d-prof" aria-label="Идеи по профессиям">
   <div class="dhead"><h3>Кем вы работаете?</h3><button type="button" class="x" data-close aria-label="Закрыть"><svg><use href="#i-x"/></svg></button></div>
@@ -1556,13 +1647,13 @@ const rub = n => n.toLocaleString('ru-RU') + ' ₽';
 /* ===== ДАННЫЕ: здесь меняются проекты, цены и идеи ===== */
 const browser = img => `<span class="browser"><img src="${img}" alt="" loading="lazy"></span>`;
 const works = [
+  {name:'Бот ВКонтакте', what:'Сам делает рассылки и отвечает на слово в комментариях', a:'#1f3358', b:'#14121f', cls:'with-phone',
+   view:`<span class="browser"><span class="vkweb"><span class="vk-side"><i></i><i class="on"></i><i></i><i></i></span><span class="vk-main"><b>Сообщения сообщества</b><span class="chat"><i>Новое занятие в среду. Придёте?</i><i class="me">КАРТИНА</i><i>Отправила вам каталог в сообщения.</i><i class="me">Спасибо!</i></span></span></span></span><span class="mobile side"><span class="chat"><u>пример переписки</u><i>Новое занятие в среду. Придёте?</i><i class="me">КАРТИНА</i><i>Отправила вам каталог.</i></span></span>`,
+   money:'<strong>до 20 000 ₽ в год</strong> остаётся: платный сервис рассылок больше не нужен.',
+   status:'Сделано', done:true, text:'Раньше за рассылки нужно было платить сервису. Теперь свой бот без такой подписки: он рассылает сообщения и отвечает, когда человек пишет в комментариях нужное слово. Платный сервис больше не нужен, и до 20 000 ₽ в год остаётся.'},
   {name:'KIT Navigator', what:'Корпоративный сайт о поиске поставщиков в Китае', a:'#3a1020', b:'#0f1530', cls:'with-phone',
    view:browser('img/v4/kit.jpg') + `<span class="mobile side"><img src="img/v4/kit-m.webp" alt="" loading="lazy"></span>`,
    status:'Сделано', done:true, text:'Сайт о поиске поставщиков и сопровождении бизнеса в Китае.', link:'https://kitnavigator.pro/'},
-  {name:'Бот ВКонтакте', what:'Сам делает рассылки и отвечает на слово в комментариях', a:'#8a46d6', b:'#e2557f',
-   view:`<span class="mobile"><span class="chat"><u>пример переписки</u><i>Новое занятие в среду. Придёте?</i><i class="me">КАРТИНА</i><i>Отправила вам каталог в сообщения.</i><i class="me">Спасибо!</i></span></span>`,
-   money:'<strong>до 20 000 ₽ в год</strong> остаётся: платный сервис рассылок больше не нужен.',
-   status:'Сделано', done:true, text:'Раньше за рассылки нужно было платить сервису. Теперь свой бот без такой подписки: он рассылает сообщения и отвечает, когда человек пишет в комментариях нужное слово. Платный сервис больше не нужен, и до 20 000 ₽ в год остаётся.'},
   {name:'Новогодняя мастерская', what:'Лендинг с календарём, курсами, картинами и сертификатами', a:'#1d3b2c', b:'#6b4a1f', cls:'with-phone',
    view:browser('img/v4/masterskaya.webp') + `<span class="mobile side"><img src="img/v4/masterskaya-m.webp" alt="" loading="lazy"></span>`,
    status:'Сделано', done:true, text:'Праздничная страница: календарь «Древоскоп 2027», курсы, картины и подарочные сертификаты. У каждого товара своя кнопка оплаты.', link:'https://lp.julialeus.ru/novogodnyaya-masterskaya/'},
@@ -1573,12 +1664,12 @@ const works = [
    view:browser('img/v4/julia.webp') + `<span class="mobile side"><img src="img/v4/julia-m.webp" alt="" loading="lazy"></span>`,
    status:'Сделано', done:true, text:'Был устаревший сайт, в котором трудно разобраться. Сделан новый: он удобен на телефоне и ведёт к курсам и записи.', link:'https://lp.julialeus.ru/'},
   {name:'Studio Leus', what:'Этот сайт: дизайн, анимация и калькулятор', a:'#ff9c7c', b:'#5a2a86', view:browser('img/v9/studio-self.webp'),
-   status:'Черновик', text:'Сайт студии с живыми примерами. Он ещё в работе.'}
+   status:'Мой сайт', text:'Сайт моей студии: живые примеры, калькулятор стоимости и сборщик сообщения.'}
 ];
 // цена null значит «индивидуально»
 const prices = [
-  ['Сайты и лендинги', [['Лендинг, одна страница',3000],['Сайт из нескольких страниц',5000],['Сайт с анимациями, калькулятором и другими функциями',10000],['Страница со ссылками (таплинк)',3000],['Кабинет администратора на сайте',2000],['Площадка с кабинетом ученика (вход и регистрация)',5000],['Подключение оплаты на сайте',5000],['Подключение сайта к домену и хостингу',3000]],
-    'Цена зависит от сложности: текстовый сайт стоит дешевле, чем сайт с анимациями, калькуляторами и расчётами. В кабинет администратора заходите вы, чтобы управлять сайтом. Кабинет ученика нужен, когда на сайт заходят и регистрируются другие люди. Приём оплаты настраивается отдельно, это более сложная работа. Домен и хостинг оплачиваются отдельно, в прайсе указана только работа по подключению.'],
+  ['Сайты и лендинги', [['Лендинг, одна страница',3000],['Многостраничный сайт',5000],['Сайт с анимациями, калькулятором и другими функциями',10000],['Страница со ссылками (таплинк)',3000],['Кабинет администратора на сайте',2000],['Площадка с кабинетом ученика (вход и регистрация)',5000],['Подключение оплаты на сайте',5000],['Подключение сайта к домену и хостингу',3000]],
+    'Цена зависит от сложности: текстовый сайт стоит дешевле, чем сайт с анимациями, калькуляторами и расчётами. В кабинет администратора заходите вы, чтобы управлять сайтом. Кабинет ученика нужен, когда на сайт заходят и регистрируются другие люди. Приём оплаты настраивается отдельно, это более сложная работа.'],
   ['Боты и помощники', [['Бот для записи и заявок',5000],['Помощник с ответами на вопросы',5000],['Бот для рассылок и ответов на комментарии',5000],['Бот с подключением оплаты',8000]],
     'Бота можно сделать в Telegram, ВКонтакте и на вашем сайте: там, где удобно вашим клиентам. Цена зависит от числа сценариев и подключений. Бот с приёмом оплаты стоит дороже, потому что платежи нужно настроить и проверить.'],
   ['Цифровые продукты', [['Идея продукта, без создания',1500],['Цифровой продукт',1500],['Цифровой продукт с оформлением',3000],['Курс или продукт большого объёма',null]],
@@ -1588,7 +1679,7 @@ const prices = [
   ['Презентации и автоматизация', [['Презентация, 12 слайдов',500],['Интерактивная презентация, 12 слайдов',1000],['Заявки, таблицы и напоминания в Excel',5000],['Тест, подборщик или приложение',null]],
     'Цена презентации указана за 12 слайдов.'],
   ['Комплексные решения', [['Всё под ключ: сайт, бот и подключение к хостингу',10000],['Всё под ключ с приёмом оплаты',15000]],
-    'В первый комплект входят сайт из нескольких страниц, бот для записи и заявок и подключение к домену и хостингу. Во второй добавляется приём оплаты на сайте и в боте. Комплект выходит дешевле, чем заказывать всё по отдельности. Кабинеты администратора и ученика подключаются дополнительно по ценам из раздела «Сайты». Домен и хостинг оплачиваются отдельно.'],
+    'В первый комплект входят многостраничный сайт, бот для записи и заявок и подключение к домену и хостингу. Во второй добавляется приём оплаты на сайте и в боте. Комплект выходит дешевле, чем заказывать всё по отдельности. Кабинеты администратора и ученика подключаются дополнительно по ценам из раздела «Сайты».'],
   ['Сопровождение', [['Сопровождение сайта и бота, в месяц',1500]],
     'В сопровождение входят: проверка, что сайт, формы заявок и бот работают; мелкие правки текстов, цен и фото; обновления и резервные копии; напоминание о продлении домена и хостинга; ответы на ваши вопросы по работе сайта и бота. Новые разделы и функции в сопровождение не входят, их считаем отдельно по прайсу.']
 ];
@@ -1598,7 +1689,7 @@ const ideas = {
   'Фитнес-тренер':['Лендинг с программами и ценами','Календарь тренировок','Бот с напоминаниями','Видео упражнений в кабинете','Подборщик программы по цели','Страница со ссылками для соцсетей'],
   'Художник':['Онлайн-галерея работ','Сайт с каталогом картин и заявкой','Ролик о создании картины','Мастер-класс в записи','Презентация коллекции','Бот с каталогом по слову'],
   'Эксперт':['Лендинг с одной услугой','Страница со ссылками и описанием услуг','Видео о вас и вашем подходе','Интерактивная презентация','Рабочая тетрадь для клиентов','Тест, который приводит заявки'],
-  'Предприниматель':['Сайт компании из нескольких страниц','Калькулятор заказа на сайте','Бот для частых вопросов','Автоматический учёт заявок','Презентация для партнёров','Ролик о продукте'],
+  'Предприниматель':['Многостраничный сайт компании','Калькулятор заказа на сайте','Бот для частых вопросов','Автоматический учёт заявок','Презентация для партнёров','Ролик о продукте'],
   'Кондитер':['Онлайн-витрина десертов с заказом','Бот для приёма заказов на торты','Калькулятор торта: вес, начинка, цена','Видео о создании торта','Мастер-класс по десертам в записи','Страница со ссылками и меню'],
   'Бьюти-мастер':['Страница со ссылками и ценами','Бот записи с напоминаниями','Памятка по уходу после процедуры','Ролики «до и после»','Сайт с портфолио работ','Презентация услуг и цен'],
   'Нутрициолог':['Сайт с описанием программ','Дневник питания','Подборщик меню на неделю','Бот с напоминаниями','Видео с советами по питанию','Курс с материалами'],
@@ -1622,7 +1713,6 @@ const faq = [
   ['Как проходит работа?','Знакомимся, обсуждаем решение, я разрабатываю и показываю, потом запускаем.'],
   ['Сколько времени это займёт?','Всё индивидуально: от нескольких часов до 7 дней, в зависимости от масштаба и сложности проекта.'],
   ['Как проходит оплата?','Сначала я готовлю черновой вариант и показываю его вам. Если всё нравится, вы оплачиваете работу, после этого проект уходит в запуск, и всё начинает работать.'],
-  ['Сколько правок входит?','Одна правка на черновик и вторая на готовый вариант. Дальнейшие правки мы обсуждаем отдельно.'],
   ['Будет ли сопровождение?','Да. Сопровождение стоит 1 500 ₽ в месяц: проверяю, что сайт, формы заявок и бот работают, делаю мелкие правки текстов, цен и фото, слежу за обновлениями и резервными копиями, напоминаю о продлении домена и хостинга. Новые разделы и функции обсуждаем отдельно.']
 ];
 const parts = [['site','Сайты','о вас узнают и записываются'],['bot','Боты и автоматизация','отвечают и напоминают'],['video','Видео и презентации','рассказывают о вас'],['product','Продукты из ваших знаний','журнал, тетрадь, курс']];
@@ -1726,6 +1816,7 @@ $$('.band').forEach(band => {
     scenes.forEach(stopScene);
     kinds.forEach((k, n) => { k.classList.toggle('on', n === i); k.setAttribute('aria-selected', n === i); });
     scenes.forEach((s, n) => s.classList.toggle('on', n === i));
+    const label = $('.now-name', band); if (label) label.textContent = kinds[i].querySelector('b').textContent;
     if (band.classList.contains('on')) playScene(scenes[i]);
   };
   band._go = go; band._kinds = kinds;
@@ -1788,6 +1879,27 @@ $$('.band').forEach(band => {
 });
 document.addEventListener('visibilitychange', () => $$('.band').forEach(tourSync));
 
+// на телефоне у услуги сначала обещание и один пример, остальное открывается по кнопке
+$$('.band').forEach(band => {
+  band.classList.add('folded');
+  const more = document.createElement('button');
+  more.type = 'button'; more.className = 'more-btn';
+  const paint = () => { const f = band.classList.contains('folded'); more.textContent = f ? 'Раскрыть все примеры' : 'Свернуть'; more.setAttribute('aria-expanded', !f); };
+  more.addEventListener('click', () => {
+    band.classList.toggle('folded'); paint(); tourSync(band);
+    if (band.classList.contains('folded')) glideTo(band);
+  });
+  $('.cta', band).before(more); paint();
+  // под образцом: что сейчас показывается, и там же остановка автопоказа
+  const row = document.createElement('div'); row.className = 'now-row';
+  row.innerHTML = '<span class="now-name"></span>';
+  $('.stage', band).after(row);
+  if (matchMedia('(max-width: 860px)').matches) row.append($('.tour-btn', band));
+  band._go(Math.max(0, band._kinds.findIndex(k => k.classList.contains('on'))));
+});
+// в свёрнутом блоке «Сайты» показываем настоящую работу
+if (matchMedia('(max-width: 860px)').matches) $('#site')._go(2);
+
 
 /* кабинет */
 $$('[data-room]').forEach(b => b.addEventListener('click', () => { $$('[data-room]').forEach(x => x.setAttribute('aria-pressed', x === b)); $$('[data-pane]').forEach(p => p.hidden = p.dataset.pane !== b.dataset.room); }));
@@ -1833,7 +1945,7 @@ $('#ideas').addEventListener('click', e => {
 $('#ideas-go').addEventListener('click', () => {
   $('#d-prof').close();
   $('#status').textContent = 'Выбранные идеи уже в сообщении. Выберите, куда его отправить.';
-  $('#preview').scrollIntoView({block:'center', behavior:'smooth'});
+  glideTo($('#preview')); // цель пересчитывается на ходу, поэтому пересчёт высоты страницы не обрывает переход
   $('#preview').classList.remove('flash'); void $('#preview').offsetWidth; $('#preview').classList.add('flash');
 });
 showIdeas('Преподаватель'); ideasCount();
@@ -1861,13 +1973,14 @@ function renderMine() {
 }
 function pickJob(name, el, label) {
   pfPicked = name;
+  const from = el.getBoundingClientRect(), fromBox = sky.getBoundingClientRect();
   sky.classList.add('picked');
   const phone = matchMedia('(max-width: 860px)').matches, cy = phone ? 12 : 50;
-  const box = sky.getBoundingClientRect(), r = el.getBoundingClientRect();
+  const box = sky.getBoundingClientRect();
   const c = document.createElement('button');
   c.type = 'button'; c.className = 'bub center'; c.dataset.job = name; c.innerHTML = `<b>${label || name}</b>`;
   ownProf = label || (name === 'Другая сфера' ? '' : name); show();
-  c.style.cssText = `left:${r.left + r.width / 2 - box.left}px;top:${r.top + r.height / 2 - box.top}px;--s:1`;
+  c.style.cssText = `left:${from.left + from.width / 2 - fromBox.left}px;top:${from.top + from.height / 2 - fromBox.top}px;--s:1`;
   sky.append(c);
   requestAnimationFrame(() => requestAnimationFrame(() => { c.style.left = '50%'; c.style.top = cy + '%'; }));
   $$('.mote', sky).forEach(m => m.style.opacity = .2);
@@ -1899,7 +2012,7 @@ sky.addEventListener('click', e => {
     show(); ideasCount(); pfUpdate();
   }
 });
-$('#pf-back').addEventListener('click', () => { ownProf = ''; show(); renderSky(); });
+$('#pf-back').addEventListener('click', () => { ownProf = ''; show(); renderSky(); if (matchMedia('(max-width: 860px)').matches) glideTo(sky); });
 $('#pf-own').addEventListener('submit', e => {
   e.preventDefault();
   const v = $('#pf-own-in').value.replace(/\s+/g, ' ').trim();
@@ -1957,12 +2070,12 @@ $('.work-arrows .right').addEventListener('click', () => slideWork(1));
 
 /* ===== прайс и калькулятор ===== */
 $('#acc').innerHTML = prices.map(([name, items, hint]) => {
-  let known = items.filter(i => i[1] && !/в месяц|дополнительно/.test(i[0])).map(i => i[1]); const monthly = !known.length; if (monthly) known = items.filter(i => i[1]).map(i => i[1]); const lo = known.length ? Math.min(...known) : null, hi = known.length ? Math.max(...known) : null; const range = lo === null ? null : lo === hi ? rub(lo) : rub(lo).replace(' ₽', '') + ' – ' + rub(hi);
+  let known = items.filter(i => i[1] && !/в месяц|дополнительно|Кабинет администратора|Подключение/.test(i[0])).map(i => i[1]); const monthly = !known.length; if (monthly) known = items.filter(i => i[1]).map(i => i[1]); const lo = known.length ? Math.min(...known) : null, hi = known.length ? Math.max(...known) : null; const range = lo === null ? null : lo === hi ? rub(lo) : rub(lo).replace(' ₽', '') + ' – ' + rub(hi);
   return `<details name="price"><summary><b>${name}</b><span class="from">${range ? range + (monthly ? ' в месяц' : '') : 'индивидуально'}</span>${icon('down')}</summary><ul>${items.map(([t, p]) => `<li><span>${t}</span><span>${p ? rub(p) : 'индивидуально'}</span></li>`).join('')}</ul>${hint ? `<p class="hint">${hint}</p>` : ''}</details>`;
 }).join('');
 $('#faq').innerHTML = faq.map(([q, a]) => `<details name="faq"><summary><b>${q}</b>${icon('down')}</summary><div class="inner"><p>${a}</p></div></details>`).join('');
 const flat = prices.flatMap(([group, items]) => items.map(([name, price]) => ({group, name, price})));
-$('#calc').innerHTML = flat.map((s, i) => `<label><input type="checkbox" value="${i}"><span>${s.name}</span><span>${s.price ? rub(s.price) : 'индивидуально'}</span></label>`).join('');
+$('#calc').innerHTML = flat.map((s, i) => `${i && flat[i - 1].group === s.group ? '' : `<h4 class="calc-g">${s.group}</h4>`}<label><input type="checkbox" value="${i}"><span>${s.name}</span><span>${s.price ? rub(s.price) : 'индивидуально'}</span></label>`).join('');
 const counter = {v:0};
 const picked = () => $$('#calc input:checked').map(i => flat[i.value]);
 $('#calc').addEventListener('change', () => {
@@ -1974,13 +2087,14 @@ $('#to-form').addEventListener('click', () => {
   const list = picked();
   const total = list.reduce((n, s) => n + (s.price || 0), 0);
   calcText = list.length ? 'Из расчёта: ' + list.map(s => s.name.toLowerCase()).join('; ') + (total ? `. Ориентировочно ${rub(total)}.` : '.') : '';
-  show(); $('#d-calc').close(); $('#contact').scrollIntoView();
+  show(); $('#d-calc').close(); glideTo($('#contact'));
 });
 
 /* ===== плавающая кнопка ===== */
 const seen = new Map();
 const watch = new IntersectionObserver(es => { es.forEach(e => seen.set(e.target, e.isIntersecting)); $('#float').hidden = [...seen.values()].some(Boolean); });
-[$('.hero'), $('.prof'), ...$$('.band .btn'), $('#shelf'), $('.work-arrows'), $('#faq-sec'), $('#acc'), $('#contact'), $('#foot')].forEach(el => watch.observe(el));
+// кнопка связи прячется только там, где она лишняя: у «Вашего проекта», у панели идей, у заявки и в подвале
+[$('#core2'), $('#pf-bar'), $('#contact'), $('#foot')].forEach(el => watch.observe(el));
 
 /* ===== живой первый экран ===== */
 const words = ['сайт','бота','видео','презентацию','цифровой продукт'];
@@ -2007,18 +2121,18 @@ if (!calm) {
   // перед каждым блоком самолётик пролетает по прокрутке: из одного блока в следующий
   const mainEl = $('main');
   mainEl.style.position = 'relative';
-  const hops = ['#site','#bot','#video','#product','#work','#price','#about','#contact'].map((id, i) => {
+  const hops = ['#site','#bot','#video','#product','.prof','#work','#price','#about','#contact'].map((id, i) => {
     const hop = Object.assign(document.createElement('img'), {src:'img/v3/plane.png', alt:'', className:'gap-plane'});
     mainEl.append(hop);
     const last = id === '#contact', back = !last && i % 2 === 1, tilt = back ? -28 : 28;
     const anchor = () => last ? $('#contact .form') : $(id);
-    const put = () => hop.style.top = (anchor().getBoundingClientRect().top - mainEl.getBoundingClientRect().top - (last ? 44 : 40)) + 'px';
+    const put = () => hop.style.top = (anchor().getBoundingClientRect().top - mainEl.getBoundingClientRect().top - (last ? 68 : 40)) + 'px';
     put();
     if (last) {
       // последний перелёт заканчивается там, где раньше стоял неподвижный самолётик
       gsap.fromTo(hop,
-        {x:() => -hop.offsetWidth, y:90, rotation:34, scaleX:1},
-        {x:() => anchor().getBoundingClientRect().left - mainEl.getBoundingClientRect().left, y:0, rotation:0, scaleX:1, ease:'power1.out',
+        {x:() => -hop.offsetWidth, y:90, rotation:44, scaleX:1},
+        {x:() => { const f = anchor().getBoundingClientRect(); return f.left + f.width / 2 - mainEl.getBoundingClientRect().left - hop.offsetWidth / 2; }, y:0, rotation:28, scaleX:1, ease:'power1.out',
          scrollTrigger:{trigger:'#contact .form', start:'top 96%', end:'top 52%', scrub:1, invalidateOnRefresh:true}});
       return put;
     }
