@@ -13,3 +13,8 @@
 - [Портфолио](https://studioleus.ru/#work): KIT Navigator, Юлия Леус, Новогодняя мастерская, Древоскоп 2027, бот ВКонтакте, Studio Leus. Примеры школы вокала являются демонстрационными.
 - [Контакты](https://studioleus.ru/#contact)
 - [Частые вопросы](https://studioleus.ru/#faq-sec)
+
+## Подробно об услугах
+- [Сайты для экспертов и бизнеса](https://studioleus.ru/websites/)
+- [Чат-боты для Telegram и ВКонтакте](https://studioleus.ru/chatbots/)
+- [Презентации для уроков и выступлений](https://studioleus.ru/presentations/)

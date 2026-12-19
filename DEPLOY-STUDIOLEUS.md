@@ -16,5 +16,5 @@
 ## SEO/GEO
 Title, description, canonical, Open Graph, robots, карта сайта, favicon, JSON-LD (Person, Organization, WebSite, WebPage, FAQPage, OfferCatalog), естественные тексты услуг. FAQ, цены и список проектов доступны в HTML до JS; интерактивные блоки по-прежнему собираются существующим скриптом. При обновлении прайса или FAQ синхронно обновлять JSON-LD, исходный HTML, llms.txt и JS-данные. FAQ-разметка не гарантирует расширенного результата. llms.txt экспериментальный; не гарантирует рекомендации в нейросетях.
 
-## Следующие страницы (не созданы)
-Сначала /websites/, /chatbots/, /presentations/, затем /landing/, /automation/, /telegram-bots/, /vk-bots/, /video/, /digital-products/. После создания добавить их в навигацию и sitemap. Не создавать дубли ради синонимов.
+## Страницы услуг
+Включены /websites/, /chatbots/, /presentations/. Скопируйте эти папки вместе с services.css и services.js, сохраняя структуру. При изменении цен синхронизируйте содержание страниц и разметку Service.
