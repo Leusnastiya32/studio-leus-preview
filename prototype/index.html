@@ -1518,6 +1518,36 @@ body,body.v3{padding-bottom:0!important}
   .sheet{padding-inline:48px}
   .ex-note{padding-bottom:30px}
 }
+
+.msg{display:flex;align-items:flex-start;gap:12px;max-width:640px;margin:34px auto 0;text-align:left}
+.msg-ava{flex:none;width:46px;height:46px;margin-top:24px;border-radius:50%;display:grid;place-items:center;font-size:23px;color:#fff;background:linear-gradient(135deg,#8b4fd0,#e0778b)}
+.msg-col{flex:1;min-width:0}
+.msg-lab{display:block;margin:0 0 6px 4px;font-size:14px;color:#ffc9ad}
+.msg .preview{margin:0;max-width:none;background:#f4efff;color:#1c1440;border-radius:6px 22px 22px 22px;box-shadow:0 18px 30px -22px #000}
+@media (max-width:860px){
+  .msg{gap:8px;margin-top:28px}
+  .msg-ava{width:36px;height:36px;font-size:18px}
+  .band .copy{display:contents}
+  .band .copy h2{order:-3;margin:0}
+}
+
+.ex-live{max-width:640px;margin:14px auto 0;text-align:center;font:500 20px/1.35 var(--display);color:#ffc9ad}
+/* блок о вас: один шрифт, два размера, один край */
+.pb .pb-text{font-family:var(--body)}
+.pb .pb-text .role,.pb .pb-text .big,.pb .pb-text p,.pb .pb-text li{font-family:var(--body);letter-spacing:0;text-transform:none;line-height:1.55}
+.pb .pb-text .role{font-size:17px;font-weight:600;color:#ffc9ad;margin:0 0 14px}
+.pb .pb-text .big{font-size:23px;font-weight:600;line-height:1.35;color:#fff;margin:0 0 14px}
+.pb .pb-text p:not(.role):not(.big){font-size:17px;margin:0 0 16px;color:#efe9ff}
+.pb .pb-get{display:block;margin:0;padding:0;font-size:17px}
+.pb .pb-get li{display:block;padding:11px 0;border-top:1px solid rgba(255,255,255,.2);text-align:inherit;color:#efe9ff}
+.pb .pb-get li:last-child{border-bottom:1px solid rgba(255,255,255,.2)}
+@media (max-width:860px){
+  .pb .pb-text .big{font-size:21px;text-wrap:balance}
+  .pb .pb-text p,.pb .pb-text li{text-wrap:balance}
+  .pb .pb-get{max-width:360px;margin-inline:auto}
+}
+.ex-live{margin-bottom:0;padding-bottom:40px}
+@media (max-width:860px){.ex-note{padding-bottom:0}}
 </style>
 </head>
 <body class="v3">
@@ -1603,6 +1633,7 @@ body,body.v3{padding-bottom:0!important}
     <div class="wrap">
       <h2>Мои услуги</h2>
       <p class="ex-note">Все примеры ниже сделаны для одной школы вокала «Свободный голос»: видно, сколько продуктов можно создать для одного дела. Школа придумана для примера.</p>
+      <p class="ex-live">Все продукты делаю современными и живыми, с анимацией.</p>
     </div>
   </div>
   <article class="band" id="site" data-name="site">
@@ -1611,7 +1642,6 @@ body,body.v3{padding-bottom:0!important}
         <div class="copy">
           <img class="pic" src="img/v5/site.webp" width="220" height="220" alt="" loading="lazy">
           <h2>Сайты</h2>
-          <p class="ask">Здесь о вас узнают и записываются.</p>
           <p class="about-it">Сделаю сайт с нуля или обновлю старый. Помогу с адресом сайта и местом, где он будет жить, всё настрою и проверю, чтобы сайт открывался, принимал заявки и оплату. Нажмите на вид сайта, чтобы увидеть, как он выглядит.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Лендинг</b>одна страница про услугу или курс</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Таплинк</b>все ваши ссылки на одной странице</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Многостраничный сайт</b>у каждого раздела своя страница</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Личный кабинет</b>для учеников и для вас</button></li><li><button type="button" class="kind" role="tab" data-k="4"><b>Редизайн</b>новый вид и тексты старого сайта</button></li><li><button type="button" class="kind" role="tab" data-k="5"><b>Настройка и запуск</b>адрес, заявки и оплата</button></li></ul>
         </div>
@@ -1670,7 +1700,6 @@ body,body.v3{padding-bottom:0!important}
         <div class="copy">
           <img class="pic" src="img/v5/bot.webp" width="220" height="220" alt="" loading="lazy">
           <h2>Боты и автоматизация</h2>
-          <p class="ask">Бот отвечает людям, пока вы заняты.</p>
           <p class="about-it">Человек пишет боту в Telegram или ВКонтакте, нажимает кнопку и получает ваш готовый ответ. Заявка с именем и удобным временем приходит вам. Нажмите на задачу, и бот покажет, как он с ней справляется.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Ответы на вопросы</b>человек нажимает кнопку и читает ваш текст</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Запись и заявки</b>в таблицу, без ручного переписывания</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Рассылки</b>подписчикам, когда вам удобно</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Ответ на слово</b>в комментариях ВКонтакте</button></li><li><button type="button" class="kind" role="tab" data-k="4"><b>Напоминания</b>клиенту перед занятием</button></li><li><button type="button" class="kind" role="tab" data-k="5"><b>Telegram и ВКонтакте</b>где вашим людям удобнее</button></li></ul>
         </div>
@@ -1686,7 +1715,6 @@ body,body.v3{padding-bottom:0!important}
         <div class="copy">
           <img class="pic" src="img/v5/video.webp" width="220" height="220" alt="" loading="lazy">
           <h2>Видео и презентации</h2>
-          <p class="ask">Пусть о вашей работе расскажет ролик.</p>
           <p class="about-it">Сделаю короткий ролик о вас или о вашем продукте. Обычный урок оживлю: добавлю иллюстрации и движущиеся пояснения. Для выступления соберу презентацию. Нажмите на вид, чтобы посмотреть образец.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Ролик о вас</b>или о вашем продукте</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Урок с анимацией</b>пояснения двигаются на экране</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Монтаж уроков</b>переделаю записанное</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Презентация</b>в том числе интерактивная</button></li></ul>
         </div>
@@ -1717,8 +1745,7 @@ body,body.v3{padding-bottom:0!important}
         <div class="copy">
           <img class="pic" src="img/v5/product.webp" width="220" height="220" alt="" loading="lazy">
           <h2>Продукты из ваших знаний</h2>
-          <p class="ask">Продавайте то, что знаете и умеете.</p>
-          <p class="about-it">Подскажу, какой продукт собрать из ваших знаний, и оформлю его. Человек платит, ему приходит письмо со ссылкой, и продукт открывается на телефоне. Делаете один раз, продаёте многим. Нажмите на продукт, чтобы увидеть, как он выглядит.</p>
+          <p class="about-it">Подскажу, какой продукт собрать из ваших знаний, и оформлю его: современно, живо, с анимацией. Человек платит, ему приходит письмо со ссылкой, и продукт открывается на телефоне. Делаете один раз, продаёте многим. Нажмите на продукт, чтобы увидеть, как он выглядит.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Журнал или календарь</b>электронный, на телефоне</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Рабочая тетрадь</b>для клиентов и учеников</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Урок или курс</b>в записи, по порядку</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Оплата и письмо</b>человек платит, получает ссылку</button></li></ul>
         </div>
         <div class="demo stage"><div class="smp on" data-k="0" data-total="0"><div class="ph2"><div class="scr shots3"><img style="--i:0" src="img/v10/s1.webp" alt=""><img style="--i:1" src="img/v10/s2.webp" alt=""><img style="--i:2" src="img/v10/s3.webp" alt=""></div></div><p class="cap">Электронный дневник голоса: упражнение на каждый день и отметки, открывается на телефоне. Пример для школы вокала.</p></div><div class="smp" data-k="1" data-total="8000"><div class="ph2"><div class="scr wb">
@@ -1729,14 +1756,14 @@ body,body.v3{padding-bottom:0!important}
   <div class="task s" data-at="4300"><i></i>Расскажу об этом на уроке</div>
   <div class="prog s" data-at="5200">Выполнено 3 из 3</div>
 </div></div><p class="cap">Рабочая тетрадь: задания, поля для ответов и отметки о выполнении. Пример для школы вокала.</p></div><div class="smp" data-k="2" data-total="7000"><div class="ph2"><div class="scr crs">
-  <b class="ct">Курс «Свободный голос»</b>
+  <b class="ct">Курс «Первая песня»</b>
   <div class="mod s" data-at="300" style="--w:100%"><span>1. Дыхание</span><u><em></em></u></div>
   <div class="mod s" data-at="900" style="--w:100%"><span>2. Опора звука</span><u><em></em></u></div>
   <div class="mod s" data-at="1500" style="--w:62%"><span>3. Высокие ноты</span><u><em></em></u></div>
   <div class="mod s" data-at="2100" style="--w:0%"><span>4. Первая песня</span><u><em></em></u></div>
   <span class="btn2 go s" data-at="3200">Продолжить урок 3</span>
 </div></div><p class="cap">Курс: уроки идут по порядку, человек видит, сколько прошёл. Пример для школы вокала.</p></div><div class="smp" data-k="3" data-total="8500"><div class="ph2"><div class="scr pay">
-  <div class="pcard s" data-at="300"><b>Курс «Свободный голос»</b><small>9 900 ₽</small><span class="buy">Купить</span></div>
+  <div class="pcard s" data-at="300"><b>Курс «Первая песня»</b><small>9 900 ₽</small><span class="buy">Купить</span></div>
   <div class="paid s" data-at="2000"><svg><use href="#i-check"/></svg>Оплачено</div>
   <div class="mail s" data-at="3400"><svg><use href="#i-mail"/></svg><div><b>Доступ к курсу</b><small>Письмо со ссылкой пришло на почту</small></div></div>
 </div></div><p class="cap">Оплата: человек платит, и письмо со ссылкой приходит ему само.</p></div></div>
@@ -1801,11 +1828,11 @@ body,body.v3{padding-bottom:0!important}
     <div class="pb-text">
       <p class="role">специалист по цифровым продуктам</p>
       <p class="big">Помогу вам заработать деньги на том, что вы знаете и умеете.</p>
-      <p>Помогаю экспертам, предпринимателям и небольшим командам. Разбираться в технологиях самим не нужно: вы рассказываете о своём деле и идее, я предлагаю решение и веду его <b>от разработки до запуска</b>.</p>
+      <p>Помогаю экспертам, предпринимателям и небольшим командам. Вы рассказываете о своём деле и идее, я предлагаю решение и веду его от разработки до запуска.</p>
       <ul class="pb-get">
-        <li><svg><use href="#i-check"/></svg><span>Быстро вникаю в идею и переспрашиваю, если что-то неясно</span></li>
-        <li><svg><use href="#i-check"/></svg><span>В итоге у вас готовый и запущенный продукт</span></li>
-        <li><svg><use href="#i-check"/></svg><span>После запуска можно вернуться за доработкой или сопровождением</span></li>
+        <li>Быстро вникаю в идею</li>
+        <li>В итоге у вас готовый и запущенный продукт</li>
+        <li>После запуска можно вернуться за доработкой или сопровождением</li>
       </ul>
       <a class="btn" href="#contact">Обсудить проект</a>
     </div>
@@ -1824,7 +1851,11 @@ body,body.v3{padding-bottom:0!important}
     <h2>Напишите, что вам нужно</h2>
     <p class="sub" style="margin-inline:auto">Отметьте, что интересно, и выберите, где вам удобнее переписываться.</p>
     <div class="opts" id="opts"></div>
-    <p class="preview" id="preview" aria-live="polite"></p>
+    <div class="msg">
+      <span class="msg-ava" aria-hidden="true"><svg><use href="#i-msg"/></svg></span>
+      <div class="msg-col"><span class="msg-lab">Ваше сообщение, которое придёт мне</span>
+      <p class="preview" id="preview" aria-live="polite"></p></div>
+    </div>
     <div class="ways">
       <a class="way" id="way-tg" data-way="Telegram" href="https://t.me/ANASTASIYA_LEUS" target="_blank" rel="noopener noreferrer"><svg><use href="#i-tg"/></svg>Telegram</a>
       <!-- MAX вернуть, когда будет ссылка: <button type="button" class="way" data-way="MAX"><svg><use href="#i-msg"/></svg>MAX</button> -->
@@ -1928,8 +1959,8 @@ const works = [
 ];
 // цена null значит «индивидуально»
 const prices = [
-  ['Сайты и лендинги', [['Лендинг, одна страница',3000],['Многостраничный сайт',5000],['Сайт с анимациями, калькулятором и другими функциями',10000],['Страница со ссылками (таплинк)',3000],['Кабинет администратора на сайте',2000],['Площадка с кабинетом ученика (вход и регистрация)',5000],['Подключение оплаты на сайте',5000],['Подключение сайта к домену и хостингу',3000]],
-    'Цена зависит от сложности: текстовый сайт стоит дешевле, чем сайт с анимациями, калькуляторами и расчётами. В кабинет администратора заходите вы, чтобы управлять сайтом. Кабинет ученика нужен, когда на сайт заходят и регистрируются другие люди. Приём оплаты настраивается отдельно, это более сложная работа.'],
+  ['Сайты и лендинги', [['Лендинг, одна страница',7000],['Многостраничный сайт',10000],['Сайт с анимациями, калькулятором и админкой',12000],['Сайт с анимациями, калькулятором, админкой и приёмом оплаты',15000],['Страница со ссылками (таплинк)',5000],['Кабинет ученика на сайте (вход и регистрация)',5000],['Подключение оплаты на сайте',5000],['Подключение сайта к домену и хостингу',3000]],
+    'Админка — это ваш кабинет, где вы сами управляете сайтом. Кабинет ученика нужен, когда на сайт заходят и регистрируются другие люди. Сайт с админкой и приёмом оплаты за 15 000 ₽ выходит дешевле, чем добавлять оплату отдельно.'],
   ['Боты и помощники', [['Бот для записи и заявок',5000],['Помощник с ответами на вопросы',5000],['Бот для рассылок и ответов на комментарии',5000],['Бот с подключением оплаты',8000]],
     'Бота можно сделать в Telegram, ВКонтакте и на вашем сайте: там, где удобно вашим клиентам. Цена зависит от числа сценариев и подключений. Бот с приёмом оплаты стоит дороже, потому что платежи нужно настроить и проверить.'],
   ['Цифровые продукты', [['Идея продукта, без создания',1500],['Цифровой продукт',1500],['Цифровой продукт с оформлением',3000],['Курс или продукт большого объёма',null]],
@@ -1938,9 +1969,9 @@ const prices = [
     'Чем длиннее ролик, тем ниже цена за минуту. Например, монтаж одной минуты стоит 1 000 ₽, а пяти минут 4 200 ₽ вместо 5 000 ₽. Анимацию дольше двух минут, монтаж дольше десяти минут и курсы считаем индивидуально.'],
   ['Презентации и автоматизация', [['Презентация, 12 слайдов',500],['Интерактивная презентация, 12 слайдов',1000],['Заявки, таблицы и напоминания в Excel',5000],['Тест, подборщик или приложение',null]],
     'Цена презентации указана за 12 слайдов.'],
-  ['Комплексные решения', [['Всё под ключ: сайт, бот и подключение к хостингу',10000],['Всё под ключ с приёмом оплаты',15000]],
-    'В первый комплект входят многостраничный сайт, бот для записи и заявок и подключение к домену и хостингу. Во второй добавляется приём оплаты на сайте и в боте. Комплект выходит дешевле, чем заказывать всё по отдельности. Кабинеты администратора и ученика подключаются дополнительно по ценам из раздела «Сайты».'],
-  ['Сопровождение', [['Сопровождение сайта и бота, в месяц',1500]],
+  ['Комплексные решения', [['Под ключ: сайт без админки и оплаты, бот и подключение к хостингу',15000],['Под ключ с приёмом оплаты: сайт с админкой, бот и подключение к хостингу',22000]],
+    'В оба комплекта входят многостраничный сайт, бот и подключение к домену и хостингу. В первом бот принимает записи и заявки. Во втором есть админка и приём оплаты на сайте и в боте. Комплект выходит дешевле, чем заказывать всё по отдельности. Если нужны анимации, калькулятор или кабинет ученика, посчитаю комплект индивидуально.'],
+  ['Сопровождение', [['Сопровождение сайта и бота, в месяц',2500]],
     'В сопровождение входят: проверка, что сайт, формы заявок и бот работают; мелкие правки текстов, цен и фото; обновления и резервные копии; напоминание о продлении домена и хостинга; ответы на ваши вопросы по работе сайта и бота. Новые разделы и функции в сопровождение не входят, их считаем отдельно по прайсу.']
 ];
 const ideas = {
@@ -1976,7 +2007,7 @@ const faq = [
   ['Поймёте ли вы мою идею?','Да. Расскажите обычными словами, техническое задание не нужно. Я уточню детали, предложу решение и до начала работы покажу, как его понимаю.'],
   ['Что я получу в итоге?','Готовый и запущенный продукт: сайт, бота, видео или материал, которым можно пользоваться и который можно предлагать людям.'],
   ['Можно обратиться ещё раз после запуска?','Конечно. Можно вернуться за доработкой или новым продуктом, а можно взять сайт и бота на сопровождение.'],
-  ['Будет ли сопровождение?','Да. Сопровождение стоит 1 500 ₽ в месяц: проверяю, что сайт, формы заявок и бот работают, делаю мелкие правки текстов, цен и фото, слежу за обновлениями и резервными копиями, напоминаю о продлении домена и хостинга. Новые разделы и функции обсуждаем отдельно.']
+  ['Будет ли сопровождение?','Да. Сопровождение стоит 2 500 ₽ в месяц: проверяю, что сайт, формы заявок и бот работают, делаю мелкие правки текстов, цен и фото, слежу за обновлениями и резервными копиями, напоминаю о продлении домена и хостинга. Новые разделы и функции обсуждаем отдельно.']
 ];
 const parts = [['site','Сайты','о вас узнают и записываются'],['bot','Боты и автоматизация','отвечают и напоминают'],['video','Видео и презентации','рассказывают о вас'],['product','Продукты из ваших знаний','журнал, тетрадь, курс']];
 
