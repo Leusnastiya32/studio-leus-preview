@@ -1293,26 +1293,13 @@ html.plane-cursor,html.plane-cursor *{cursor:none!important}
 .host-note b{display:block;margin-bottom:4px;font:500 21px var(--display);color:#fff}
 
 /* ===== v36: пример презентации, настоящий сайт, «Ваш проект» на телефоне ===== */
-a.bwin{display:block;color:inherit;text-decoration:none;transition:transform .3s,box-shadow .3s}
-a.bwin:hover{transform:translateY(-4px);box-shadow:0 36px 50px -24px #000,0 0 40px -10px var(--pink)}
-.sheet,.sheet.s1,.sheet.s2,.sheet.s3,.sheet.s4{font-family:Georgia,'Times New Roman',serif}
-.sheet.s1{background:linear-gradient(155deg,#0f2a1d,#1b3f2c 60%,#2a5a3e)}
-.sheet.s2{background:linear-gradient(155deg,#0d2418,#16372a 65%,#1f4a36)}
-.sheet.s3{background:linear-gradient(155deg,#10301f,#1d4a33 60%,#2f6a47)}
-.sheet.s4{background:linear-gradient(155deg,#16372a,#27573d 60%,#b9964a)}
-.sheet::before{background:radial-gradient(closest-side,rgba(217,180,90,.5),transparent)}
-.sheet h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:30px;color:#f4efe0}
-.sheet p{font-family:Georgia,'Times New Roman',serif;color:#e4dcc6;font-size:16px}
-.sheet .num{color:#d9b45a;font-family:var(--display)}
-.sheet.s3 p{max-width:none;padding:9px 0;border-top:1px solid rgba(217,180,90,.4)}
+.bwin{display:block;color:inherit;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.bwin:hover{transform:translateY(-4px);box-shadow:0 36px 50px -24px #000,0 0 40px -10px var(--pink)}
+.sheet.s3 p{max-width:none;padding:9px 0;border-top:1px solid rgba(255,201,173,.35)}
 .sheet.s3 h3{margin-bottom:4px}
-.sheet .art{position:absolute;right:22px;bottom:22px;width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid #d9b45a;box-shadow:0 0 0 6px rgba(217,180,90,.18)}
+.sheet .art{position:absolute;right:22px;bottom:22px;width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid #ffc9ad;box-shadow:0 0 0 6px rgba(255,201,173,.18)}
 .sheet.s1 p{max-width:64%}
-.sheet .opt{font-family:var(--body);color:#f4efe0;background:rgba(244,239,224,.08);border-color:rgba(217,180,90,.55)}
-.sheet .opt i{background:linear-gradient(90deg,#2f6a47,#b9964a)}
-.sheet .pill{background:#d9b45a;color:#10301f;text-decoration:none;font-family:var(--body)}
 @keyframes pillpulse{70%{box-shadow:0 0 0 14px rgba(217,180,90,0)}}
-.sheet .pill{box-shadow:0 0 0 0 rgba(217,180,90,.5)}
 
 .pbase{display:none}
 body.v3 .th.pbase{display:none}
@@ -1449,7 +1436,7 @@ body,body.v3{padding-bottom:0!important}
 .dom .s:not(.show){opacity:.22}
 .launch{gap:10px}
 .dom .launch .row{padding-block:15px}
-a.bwin{height:var(--h);display:flex;flex-direction:column}
+.bwin{height:var(--h);display:flex;flex-direction:column}
 .bshots{flex:none}
 .bthumbs{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:8px;padding:8px}
 .bthumbs{grid-template-columns:repeat(4,1fr)}
@@ -1505,6 +1492,32 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   .pb .pb-text p{text-shadow:0 2px 10px rgba(14,8,38,.9),0 0 3px rgba(14,8,38,.7)}
   .pb .pb-text{padding-top:0;text-align:center}
 }
+
+.ex-note{max-width:640px;margin:14px auto 0;text-align:center;font-size:17px;line-height:1.45;color:#efe9ff}
+.foot-line{margin:-4px 0 18px;font:500 20px var(--display);color:#ffc9ad}
+.pb-get{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px;color:#fff}
+.pb-get li,.did li{display:flex;gap:10px;align-items:flex-start;text-align:left;line-height:1.4}
+.pb-get svg,.did svg{flex:none;width:18px;height:18px;margin-top:2px;color:#ffb08f}
+.dbody h4{margin:16px 0 6px;font:600 17px var(--display);color:#ffc9ad}
+.did{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (max-width:860px){.pb-get{max-width:360px;margin-inline:auto}}
+.vreel{position:absolute;inset:0;overflow:hidden;background:#120b30}
+.vreel figure{position:absolute;inset:0;margin:0;opacity:0;animation:vreel 12s infinite;animation-delay:calc(var(--i) * 3s)}
+.vreel img{width:100%;height:100%;object-fit:cover;animation:vzoom 12s linear infinite;animation-delay:calc(var(--i) * 3s)}
+.vreel figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 34px;text-align:center;color:#fff;background:linear-gradient(transparent,rgba(14,8,38,.92) 55%)}
+.vreel b{display:block;font:600 25px/1.12 var(--display)}
+.vreel span{display:block;margin-top:6px;font-size:15px}
+.vprog{position:absolute;left:14px;bottom:14px;height:4px;width:calc(100% - 28px);border-radius:4px;background:#ffb08f;transform-origin:left;animation:vprog 12s linear infinite}
+@keyframes vreel{0%{opacity:0}4%,25%{opacity:1}29%,100%{opacity:0}}
+@keyframes vzoom{0%{transform:scale(1)}30%,100%{transform:scale(1.14)}}
+@keyframes vprog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.vreel figure,.vreel img,.vprog{animation:none}.vreel figure:first-child{opacity:1}}
+@media (max-width:860px){
+  .smp .bwin .bshots{flex:none;aspect-ratio:1265/800}
+  .smp .bwin .bthumbs{display:grid;flex:1}
+  .sheet{padding-inline:48px}
+  .ex-note{padding-bottom:30px}
+}
 </style>
 </head>
 <body class="v3">
@@ -1555,7 +1568,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   <div class="glow" aria-hidden="true"></div>
   <img class="fly" id="fly" src="img/v3/plane.png" alt="">
   <div class="wrap head">
-    <p class="who"><b>Анастасия Леус</b><span>эксперт по цифровым решениям</span></p>
+    <p class="who"><b>Анастасия Леус</b><span>специалист по цифровым продуктам</span></p>
     <div class="mid">
       <h1 aria-label="Сделаю сайт, бота, видео или другое цифровое решение для вашего дела">
         <span aria-hidden="true">Сделаю<span class="swap"><em id="word">сайт</em></span>для вашего дела</span>
@@ -1589,6 +1602,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   <div class="svc-head">
     <div class="wrap">
       <h2>Мои услуги</h2>
+      <p class="ex-note">Все примеры ниже сделаны для одной школы вокала «Свободный голос»: видно, сколько продуктов можно создать для одного дела. Школа придумана для примера.</p>
     </div>
   </div>
   <article class="band" id="site" data-name="site">
@@ -1621,11 +1635,11 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   <span class="tapb">Группа ВКонтакте</span>
   <span class="tapb">Расписание и цены</span>
   <small class="tapfoot">Москва и онлайн</small>
-</div></div></div><p class="cap">Таплинк: электронная визитка. В неё помещаются и ссылки, и рассказ о вас, и список услуг, а человек выбирает, куда пойти дальше. Пример для школы вокала.</p></div><div class="smp" data-k="2" data-total="0"><a class="bwin" href="https://julialeus.ru/" target="_blank" rel="noopener" aria-label="Открыть настоящий сайт Юлии Леус">
-  <div class="bbar"><span></span><span></span><span></span><em>julialeus.ru</em></div>
-  <div class="bnav"><i style="--i:0">Главная</i><i style="--i:1">Обо мне</i><i style="--i:2">Мастерская</i><i style="--i:3">Каталог</i></div>
-  <div class="bshots"><img style="--i:0" src="img/v4/julia.webp" alt=""><img style="--i:1" src="img/v6/obo.webp" alt=""><img style="--i:2" src="img/v4/masterskaya.webp" alt=""><img style="--i:3" src="img/v7/catalog.webp" alt=""></div>
-<span class="bthumbs"><img src="img/v4/julia.webp" alt=""><img src="img/v6/obo.webp" alt=""><img src="img/v4/masterskaya.webp" alt=""><img src="img/v7/catalog.webp" alt=""></span><span class="bopen">Открыть настоящий сайт</span></a><p class="cap">Многостраничный сайт: главная, обо мне, мастерская и каталог курсов, у каждого раздела своя страница. Это настоящий сайт Юлии Леус. Нажмите, чтобы открыть.</p></div><div class="smp" data-k="3" data-total="0"><div class="card-box">
+</div></div></div><p class="cap">Таплинк: электронная визитка. В неё помещаются и ссылки, и рассказ о вас, и список услуг, а человек выбирает, куда пойти дальше. Пример для школы вокала.</p></div><div class="smp" data-k="2" data-total="0"><div class="bwin">
+  <div class="bbar"><span></span><span></span><span></span><em>vokal-marii.ru</em></div>
+  <div class="bnav"><i style="--i:0">Главная</i><i style="--i:1">Педагог</i><i style="--i:2">Программы</i><i style="--i:3">Цены</i></div>
+  <div class="bshots"><img style="--i:0" src="img/v10/p1.webp" alt=""><img style="--i:1" src="img/v10/p2.webp" alt=""><img style="--i:2" src="img/v10/p3.webp" alt=""><img style="--i:3" src="img/v10/p4.webp" alt=""></div>
+<span class="bthumbs"><img src="img/v10/p1.webp" alt=""><img src="img/v10/p2.webp" alt=""><img src="img/v10/p3.webp" alt=""><img src="img/v10/p4.webp" alt=""></span></div><p class="cap">Многостраничный сайт школы: главная, преподаватель, программы, расписание и цены. У каждого раздела своя страница.</p></div><div class="smp" data-k="3" data-total="0"><div class="card-box">
   <div class="tabs"><button type="button" aria-pressed="true" data-room="pupil">Ученик</button><button type="button" aria-pressed="false" data-room="teacher">Учитель</button></div>
   <div data-pane="pupil"><div class="row">Дыхание<svg><use href="#i-check"/></svg></div><div class="row">Опора звука<svg><use href="#i-check"/></svg></div><div class="row">Высокие ноты<span>впереди</span></div><div class="row">Первая песня<span>впереди</span></div></div>
   <div data-pane="teacher" hidden><div class="row">Ольга<span class="bar" style="--w:50%"></span></div><div class="row">Игорь<span class="bar" style="--w:75%"></span></div><div class="row">Анна<span class="bar" style="--w:25%"></span></div><div class="row">Добавить урок<span>+</span></div></div>
@@ -1660,7 +1674,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
           <p class="about-it">Человек пишет боту в Telegram или ВКонтакте, нажимает кнопку и получает ваш готовый ответ. Заявка с именем и удобным временем приходит вам. Нажмите на задачу, и бот покажет, как он с ней справляется.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Ответы на вопросы</b>человек нажимает кнопку и читает ваш текст</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Запись и заявки</b>в таблицу, без ручного переписывания</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Рассылки</b>подписчикам, когда вам удобно</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Ответ на слово</b>в комментариях ВКонтакте</button></li><li><button type="button" class="kind" role="tab" data-k="4"><b>Напоминания</b>клиенту перед занятием</button></li><li><button type="button" class="kind" role="tab" data-k="5"><b>Telegram и ВКонтакте</b>где вашим людям удобнее</button></li></ul>
         </div>
-        <div class="demo stage"><div class="smp on" data-k="0" data-total="0" data-hook="talk"><div class="ph2 "><div class="scr chat2"><div class="chead">Бот Марии</div><div class="cbody" id="log" aria-live="polite"></div><div class="ckeys"><button type="button" data-a="Первое занятие 40 минут. Цены пришлю списком.">Сколько стоит?</button><button type="button" data-a="Свободно во вторник в 18:00.">Когда можно?</button></div></div></div><p class="cap">Ответы на вопросы: нажмите на кнопки внизу и посмотрите, как отвечает бот. Пример для школы вокала.</p></div><div class="smp" data-k="1" data-total="9000"><div class="botwrap"><div class="ph2 "><div class="scr chat2"><div class="chead">Бот Марии</div><div class="cbody"><i class="s" data-at="400">Здравствуйте! На какой день записать?</i><div class="s opts2" data-at="1300"><span>Вт</span><span>Ср</span><span>Сб</span></div><i class="s me" data-at="2300">Вт</i><i class="s" data-at="3100">Во сколько?</i><i class="s me" data-at="4000">18:00</i><i class="s" data-at="4900">Записала: вторник, 18:00.</i></div></div></div><div class="sheet2"><b>Таблица заявок</b><div class="tr"><span>Игорь</span><span>пн</span><span>17:00</span></div><div class="tr s" data-at="5800"><span>Ольга</span><span>вт</span><span>18:00</span></div></div></div><p class="cap">Запись: человек выбирает день и время, а заявка сама появляется в вашей таблице.</p></div><div class="smp" data-k="2" data-total="6500"><div class="ph2 "><div class="scr chat2"><div class="chead">Рассылка</div><div class="cbody"><div class="stat s" data-at="300"><small>Получателей</small><b data-count="248">0</b><u><em></em></u></div><i class="s" data-at="2200">Новое занятие в среду в 18:00. Записаться?</i><i class="s btn2" data-at="3000">Записаться</i></div></div></div><p class="cap">Рассылка: одно сообщение сразу получают все подписчики.</p></div><div class="smp" data-k="3" data-total="7000"><div class="ph2"><div class="scr post"><div class="phead">Сообщество</div><div class="pbody"><img src="img/v3/card3.jpg" alt=""><p><b>Каталог картин.</b> Напишите в комментариях КАРТИНА, и я пришлю каталог.</p><div class="cm s" data-at="1200"><b>Анна</b>КАРТИНА</div><div class="cm bot s" data-at="2600"><b>Бот</b>Анна, отправила каталог вам в сообщения.</div><div class="sent s" data-at="3800"><svg><use href="#i-check"/></svg>Каталог в личных сообщениях</div></div></div></div><p class="cap">Ответ на слово: человек пишет слово в комментариях, и бот присылает ему обещанное в личные сообщения.</p></div><div class="smp" data-k="4" data-total="7500"><div class="ph2 "><div class="scr chat2"><div class="chead">Бот Марии</div><div class="cbody"><i class="s" data-at="400">Напоминаю: завтра в 18:00 занятие. Придёте?</i><div class="s opts2" data-at="1200"><span>Приду</span><span>Перенести</span></div><i class="s me" data-at="2400">Приду</i><i class="s" data-at="3200">Отлично, ждём вас!</i></div></div></div><p class="cap">Напоминание: перед занятием бот спрашивает, придёт ли человек, и записывает ответ.</p></div><div class="smp" data-k="5" data-total="5500"><div class="duo"><div class="duo-item"><div class="ph2 mini" style="--hc:#2f86c4"><div class="scr chat2"><div class="chead">Telegram</div><div class="cbody"><i class="s" data-at="500">Здравствуйте! Что подсказать?</i><i class="s me" data-at="1500">Сколько стоит?</i><i class="s" data-at="2500">Первое занятие 40 минут.</i></div></div></div></div><div class="duo-item"><div class="ph2 mini" style="--hc:#4a6fa5"><div class="scr chat2"><div class="chead">ВКонтакте</div><div class="cbody"><i class="s" data-at="500">Здравствуйте! Что подсказать?</i><i class="s me" data-at="1500">Сколько стоит?</i><i class="s" data-at="2500">Первое занятие 40 минут.</i></div></div></div></div></div><p class="cap">Один и тот же бот работает и в Telegram, и во ВКонтакте.</p></div></div>
+        <div class="demo stage"><div class="smp on" data-k="0" data-total="0" data-hook="talk"><div class="ph2 "><div class="scr chat2"><div class="chead">Бот Марии</div><div class="cbody" id="log" aria-live="polite"></div><div class="ckeys"><button type="button" data-a="Первое занятие 40 минут. Цены пришлю списком.">Сколько стоит?</button><button type="button" data-a="Свободно во вторник в 18:00.">Когда можно?</button></div></div></div><p class="cap">Ответы на вопросы: нажмите на кнопки внизу и посмотрите, как отвечает бот. Пример для школы вокала.</p></div><div class="smp" data-k="1" data-total="9000"><div class="botwrap"><div class="ph2 "><div class="scr chat2"><div class="chead">Бот Марии</div><div class="cbody"><i class="s" data-at="400">Здравствуйте! На какой день записать?</i><div class="s opts2" data-at="1300"><span>Вт</span><span>Ср</span><span>Сб</span></div><i class="s me" data-at="2300">Вт</i><i class="s" data-at="3100">Во сколько?</i><i class="s me" data-at="4000">18:00</i><i class="s" data-at="4900">Записала: вторник, 18:00.</i></div></div></div><div class="sheet2"><b>Таблица заявок</b><div class="tr"><span>Игорь</span><span>пн</span><span>17:00</span></div><div class="tr s" data-at="5800"><span>Ольга</span><span>вт</span><span>18:00</span></div></div></div><p class="cap">Запись: человек выбирает день и время, а заявка сама появляется в вашей таблице.</p></div><div class="smp" data-k="2" data-total="6500"><div class="ph2 "><div class="scr chat2"><div class="chead">Рассылка</div><div class="cbody"><div class="stat s" data-at="300"><small>Получателей</small><b data-count="248">0</b><u><em></em></u></div><i class="s" data-at="2200">Новое занятие в среду в 18:00. Записаться?</i><i class="s btn2" data-at="3000">Записаться</i></div></div></div><p class="cap">Рассылка: одно сообщение сразу получают все подписчики.</p></div><div class="smp" data-k="3" data-total="7000"><div class="ph2"><div class="scr post"><div class="phead">Сообщество</div><div class="pbody"><img src="img/v3/headphones.jpg" alt=""><p><b>Бесплатный урок дыхания.</b> Напишите в комментариях ПЕСНЯ, и я пришлю запись.</p><div class="cm s" data-at="1200"><b>Анна</b>ПЕСНЯ</div><div class="cm bot s" data-at="2600"><b>Бот</b>Анна, отправила урок вам в сообщения.</div><div class="sent s" data-at="3800"><svg><use href="#i-check"/></svg>Урок в личных сообщениях</div></div></div></div><p class="cap">Ответ на слово: человек пишет слово в комментариях, и бот присылает ему обещанное в личные сообщения.</p></div><div class="smp" data-k="4" data-total="7500"><div class="ph2 "><div class="scr chat2"><div class="chead">Бот Марии</div><div class="cbody"><i class="s" data-at="400">Напоминаю: завтра в 18:00 занятие. Придёте?</i><div class="s opts2" data-at="1200"><span>Приду</span><span>Перенести</span></div><i class="s me" data-at="2400">Приду</i><i class="s" data-at="3200">Отлично, ждём вас!</i></div></div></div><p class="cap">Напоминание: перед занятием бот спрашивает, придёт ли человек, и записывает ответ.</p></div><div class="smp" data-k="5" data-total="5500"><div class="duo"><div class="duo-item"><div class="ph2 mini" style="--hc:#2f86c4"><div class="scr chat2"><div class="chead">Telegram</div><div class="cbody"><i class="s" data-at="500">Здравствуйте! Что подсказать?</i><i class="s me" data-at="1500">Сколько стоит?</i><i class="s" data-at="2500">Первое занятие 40 минут.</i></div></div></div></div><div class="duo-item"><div class="ph2 mini" style="--hc:#4a6fa5"><div class="scr chat2"><div class="chead">ВКонтакте</div><div class="cbody"><i class="s" data-at="500">Здравствуйте! Что подсказать?</i><i class="s me" data-at="1500">Сколько стоит?</i><i class="s" data-at="2500">Первое занятие 40 минут.</i></div></div></div></div></div><p class="cap">Один и тот же бот работает и в Telegram, и во ВКонтакте.</p></div></div>
         </div>
         <div class="cta"><a class="btn" href="#contact" data-want="Боты и автоматизация">Хочу бот</a></div>
       </div>
@@ -1676,7 +1690,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
           <p class="about-it">Сделаю короткий ролик о вас или о вашем продукте. Обычный урок оживлю: добавлю иллюстрации и движущиеся пояснения. Для выступления соберу презентацию. Нажмите на вид, чтобы посмотреть образец.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Ролик о вас</b>или о вашем продукте</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Урок с анимацией</b>пояснения двигаются на экране</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Монтаж уроков</b>переделаю записанное</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Презентация</b>в том числе интерактивная</button></li></ul>
         </div>
-        <div class="demo stage"><div class="smp on" data-k="0" data-total="0" data-hook="video"><div class="ph2"><video class="reelv" src="img/v6/reel.mp4" poster="img/v6/reel.jpg" muted loop playsinline preload="none"></video></div><p class="cap">Ролик о моих услугах, 39 секунд. Это настоящий ролик, который я сделала. Звук выключен.</p></div><div class="smp" data-k="1" data-total="0"><div class="lesson">
+        <div class="demo stage"><div class="smp on" data-k="0" data-total="0" data-hook="video"><div class="ph2"><div class="scr vreel"><figure style="--i:0"><img src="img/v3/stage.jpg" alt=""><figcaption><b>Свободный голос</b><span>Школа вокала для взрослых</span></figcaption></figure><figure style="--i:1"><img src="img/v3/piano.jpg" alt=""><figcaption><b>Страшно петь вслух?</b><span>Начнём с дыхания</span></figcaption></figure><figure style="--i:2"><img src="img/v3/headphones.jpg" alt=""><figcaption><b>8 уроков</b><span>и первая песня целиком</span></figcaption></figure><figure style="--i:3"><img src="img/v3/card2.jpg" alt=""><figcaption><b>Пробный урок</b><span>Запишитесь на сайте</span></figcaption></figure><div class="vprog"></div></div></div><p class="cap">Короткий ролик о школе: кадры, крупные надписи и приглашение на пробный урок. Пример ролика.</p></div><div class="smp" data-k="1" data-total="0"><div class="lesson">
   <b class="lt">Как дышать при пении</b>
   <div class="lungs"><i></i><i></i><span class="in">Вдох</span><span class="out">Выдох</span></div>
   <div class="lbar"><em></em></div>
@@ -1687,11 +1701,11 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   <div class="mhead"></div></div>
   <div class="mkey"><span><i class="ok"></i>оставляю</span><span><i class="cut"></i>убираю</span></div>
 </div><p class="cap">Монтаж: убираю паузы и лишнее из записанного урока, оставляю главное. Цифры для примера.</p></div><div class="smp" data-k="3" data-total="0"><div class="deckbox"><div class="deck">
-  <div class="sheet s1"><span class="num">1 / 4</span><h3>Древоскоп 2027</h3><p>Календарь силы деревьев, лунных дорог и кодов судьбы</p><img class="art" src="img/v7/drev-art.webp" alt=""></div>
-  <div class="sheet s2" id="poll"><span class="num">2 / 4</span><h3>Три дня в подарок</h3><p>Нажмите на день, и он откроется.</p><button type="button" class="opt" style="--w:100%"><i></i>1 января<em>открыто</em></button><button type="button" class="opt" style="--w:100%"><i></i>2 января<em>открыто</em></button><button type="button" class="opt" style="--w:100%"><i></i>3 января<em>открыто</em></button></div>
-  <div class="sheet s3"><span class="num">3 / 4</span><h3>Что внутри</h3><p>Дерево и подсказка на каждый день</p><p>Описание каждого месяца</p><p>Практики на весь год</p></div>
-  <div class="sheet s4"><span class="num">4 / 4</span><h3>Полная версия</h3><p>Все дни, месяцы и практики открываются после оплаты.</p><a class="pill" href="https://julialeus.ru/drevoskop2027/" target="_blank" rel="noopener">Открыть календарь</a></div>
-</div><div class="keys"><button type="button" id="flip">Следующий слайд</button></div></div><p class="cap">Презентация: слайды для выступления или интерактивные, где зритель сам нажимает. Пример сделан по настоящему календарю «Древоскоп 2027». Нажмите на день.</p></div></div>
+  <div class="sheet s1"><span class="num">1 / 4</span><h3>Свободный голос</h3><p>Школа вокала для взрослых: кто мы и чему учим</p><img class="art" src="img/v3/stage.jpg" alt=""></div>
+  <div class="sheet s2" id="poll"><span class="num">2 / 4</span><h3>Что вы хотите петь?</h3><p>Нажмите на вариант.</p><button type="button" class="opt" style="--w:52%"><i></i>Любимые песни<em>52%</em></button><button type="button" class="opt" style="--w:30%"><i></i>Для себя и близких<em>30%</em></button><button type="button" class="opt" style="--w:18%"><i></i>Выступать на сцене<em>18%</em></button></div>
+  <div class="sheet s3"><span class="num">3 / 4</span><h3>Программа</h3><p>Дыхание и опора звука</p><p>Диапазон и высокие ноты</p><p>Первая песня целиком</p></div>
+  <div class="sheet s4"><span class="num">4 / 4</span><h3>Пробный урок</h3><p>Познакомимся и подберём программу.</p><span class="pill">Записаться</span></div>
+</div><div class="keys"><button type="button" id="flip">Следующий слайд</button></div></div><p class="cap">Презентация школы: слайды для выступления или интерактивные, где зритель сам нажимает. Нажмите на вариант ответа.</p></div></div>
         </div>
         <div class="cta"><a class="btn" href="#contact" data-want="Видео и презентации">Хочу видео</a></div>
       </div>
@@ -1707,7 +1721,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
           <p class="about-it">Подскажу, какой продукт собрать из ваших знаний, и оформлю его. Человек платит, ему приходит письмо со ссылкой, и продукт открывается на телефоне. Делаете один раз, продаёте многим. Нажмите на продукт, чтобы увидеть, как он выглядит.</p>
           <ul class="kinds" role="tablist"><li><button type="button" class="kind on" role="tab" data-k="0"><b>Журнал или календарь</b>электронный, на телефоне</button></li><li><button type="button" class="kind" role="tab" data-k="1"><b>Рабочая тетрадь</b>для клиентов и учеников</button></li><li><button type="button" class="kind" role="tab" data-k="2"><b>Урок или курс</b>в записи, по порядку</button></li><li><button type="button" class="kind" role="tab" data-k="3"><b>Оплата и письмо</b>человек платит, получает ссылку</button></li></ul>
         </div>
-        <div class="demo stage"><div class="smp on" data-k="0" data-total="0"><div class="ph2"><div class="scr shots3"><img style="--i:0" src="img/v6/drev-1.webp" alt=""><img style="--i:1" src="img/v6/drev-2.webp" alt=""><img style="--i:2" src="img/v6/drev-3.webp" alt=""></div></div><p class="cap">Электронный календарь «Древоскоп 2027», который я сделала: месяцы, дни и подсказки на телефоне. Три дня января открыты бесплатно.</p></div><div class="smp" data-k="1" data-total="8000"><div class="ph2"><div class="scr wb">
+        <div class="demo stage"><div class="smp on" data-k="0" data-total="0"><div class="ph2"><div class="scr shots3"><img style="--i:0" src="img/v10/s1.webp" alt=""><img style="--i:1" src="img/v10/s2.webp" alt=""><img style="--i:2" src="img/v10/s3.webp" alt=""></div></div><p class="cap">Электронный дневник голоса: упражнение на каждый день и отметки, открывается на телефоне. Пример для школы вокала.</p></div><div class="smp" data-k="1" data-total="8000"><div class="ph2"><div class="scr wb">
   <b class="wbt">Рабочая тетрадь: мой голос</b>
   <div class="task s" data-at="500"><i></i>Спою «ми-ми-ми» на одной ноте</div>
   <div class="task s" data-at="1700"><i></i>Запишу голос на телефон</div>
@@ -1722,9 +1736,9 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   <div class="mod s" data-at="2100" style="--w:0%"><span>4. Первая песня</span><u><em></em></u></div>
   <span class="btn2 go s" data-at="3200">Продолжить урок 3</span>
 </div></div><p class="cap">Курс: уроки идут по порядку, человек видит, сколько прошёл. Пример для школы вокала.</p></div><div class="smp" data-k="3" data-total="8500"><div class="ph2"><div class="scr pay">
-  <div class="pcard s" data-at="300"><b>Календарь на год</b><small>1 999 ₽</small><span class="buy">Купить</span></div>
+  <div class="pcard s" data-at="300"><b>Курс «Свободный голос»</b><small>9 900 ₽</small><span class="buy">Купить</span></div>
   <div class="paid s" data-at="2000"><svg><use href="#i-check"/></svg>Оплачено</div>
-  <div class="mail s" data-at="3400"><svg><use href="#i-mail"/></svg><div><b>Ваш календарь</b><small>Письмо со ссылкой пришло на почту</small></div></div>
+  <div class="mail s" data-at="3400"><svg><use href="#i-mail"/></svg><div><b>Доступ к курсу</b><small>Письмо со ссылкой пришло на почту</small></div></div>
 </div></div><p class="cap">Оплата: человек платит, и письмо со ссылкой приходит ему само.</p></div></div>
         </div>
         <div class="cta"><a class="btn" href="#contact" data-want="Продукты из ваших знаний">Хочу свой продукт</a></div>
@@ -1774,7 +1788,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
       <button type="button" class="btn" data-open="d-calc">Рассчитать стоимость проекта</button>
     </div>
     <p class="warn">Цены ориентировочные: итоговая стоимость может меняться в зависимости от сложности работы. Цены на сайте не являются публичной офертой.</p>
-    <p class="terms">Сначала черновик, оплата после того, как вам всё понравится. Срок от нескольких часов до 7 дней.</p>
+    <p class="terms">Стоимость и сроки согласуем до начала работы. Делаю проект поэтапно, условия оплаты зависят от объёма. Срок от нескольких часов до 7 дней.</p>
     <div class="acc" id="acc"></div>
     <div class="host-note"><b>Домен и хостинг оплачиваются отдельно.</b> Их покупает и оплачивает клиент напрямую сервису. В прайсе указана только моя работа.</div>
   </div>
@@ -1785,10 +1799,14 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
   <div class="pb-photo" role="img" aria-label="Анастасия Леус"></div>
   <div class="wrap pb-wrap">
     <div class="pb-text">
-      <p class="role">эксперт по цифровым решениям</p>
+      <p class="role">специалист по цифровым продуктам</p>
       <p class="big">Помогу вам заработать деньги на том, что вы знаете и умеете.</p>
-      <p>Делаю из ваших знаний продукт и собираю всё для продажи: сайт, бота, видео и оформление.</p>
-      <p>Разбираться в технологиях и писать техническое задание не нужно. Расскажите о своём деле обычными словами.</p>
+      <p>Помогаю экспертам, предпринимателям и небольшим командам. Разбираться в технологиях самим не нужно: вы рассказываете о своём деле и идее, я предлагаю решение и веду его <b>от разработки до запуска</b>.</p>
+      <ul class="pb-get">
+        <li><svg><use href="#i-check"/></svg><span>Быстро вникаю в идею и переспрашиваю, если что-то неясно</span></li>
+        <li><svg><use href="#i-check"/></svg><span>В итоге у вас готовый и запущенный продукт</span></li>
+        <li><svg><use href="#i-check"/></svg><span>После запуска можно вернуться за доработкой или сопровождением</span></li>
+      </ul>
       <a class="btn" href="#contact">Обсудить проект</a>
     </div>
   </div>
@@ -1812,7 +1830,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
       <!-- MAX вернуть, когда будет ссылка: <button type="button" class="way" data-way="MAX"><svg><use href="#i-msg"/></svg>MAX</button> -->
       <a class="way" id="way-vk" data-way="ВКонтакте" href="https://vk.me/leusa" target="_blank" rel="noopener noreferrer"><svg><use href="#i-vk"/></svg>ВКонтакте</a>
     </div>
-    <p class="terms">Сначала черновик, оплата после того, как вам всё понравится. Срок от нескольких часов до 7 дней.</p>
+    <p class="terms">Стоимость и сроки согласуем до начала работы. Делаю проект поэтапно, условия оплаты зависят от объёма. Срок от нескольких часов до 7 дней.</p>
     <p class="status-line" id="status" role="status"></p>
   </div>
 </section>
@@ -1821,6 +1839,7 @@ a.bwin{height:var(--h);display:flex;flex-direction:column}
 <footer id="foot">
   <div class="wrap">
     <h2>Давайте сделаем ваш проект</h2>
+    <p class="foot-line">От разработки до запуска.</p>
     <a class="btn" href="#contact">Написать мне</a>
     <div class="social">
       <a href="https://t.me/ANASTASIYA_LEUS" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg><use href="#i-tg"/></svg></a>
@@ -1891,21 +1910,21 @@ const browser = img => `<span class="browser"><img src="${img}" alt="" loading="
 const works = [
   {name:'Бот ВКонтакте', what:'Личный бот сам делает рассылки и отвечает людям за вас. Платить сервису рассылок больше не нужно.', a:'#1f3358', b:'#14121f', cls:'with-phone',
    view:`<span class="browser"><span class="vkweb"><span class="vk-side"><i></i><i class="on"></i><i></i><i></i></span><span class="vk-main"><b>Сообщения сообщества</b><span class="chat"><i>Новое занятие в среду. Придёте?</i><i class="me">КАРТИНА</i><i>Отправила вам каталог в сообщения.</i><i class="me">Спасибо!</i></span></span></span></span><span class="mobile side"><span class="chat"><u>пример переписки</u><i>Новое занятие в среду. Придёте?</i><i class="me">КАРТИНА</i><i>Отправила вам каталог.</i></span></span>`,
-   status:'Сделано', done:true, text:'Ваш личный бот в сообществе ВКонтакте. Вот что он умеет:<br><br>Сам рассылает сообщения подписчикам.<br>Отвечает, когда человек пишет в комментариях нужное слово.<br>Отвечает за вас в переписке.<br>Начисляет свою валюту, например баллы или монеты.<br>Даёт задания, а участники получают за них награды.<br><br>Платить сервису рассылок больше не нужно.'},
+   status:'Сделано', done:true, task:'Заменить платный сервис рассылок своим ботом. Это настоящая автоматизация прямо ВКонтакте.', did:['Собрала личного бота и подключила его к сообществу','Разместила на хостинге клиента','Настроила рассылки подписчикам','Настроила ответы на нужное слово в комментариях','Настроила ответы в переписке','Добавила свою валюту: участникам начисляются баллы или монеты','Сделала задания, за которые участники получают награды'], now:'Бот сам рассылает, отвечает и начисляет награды. Платить сервису рассылок больше не нужно.'},
   {name:'KIT Navigator', what:'Корпоративный сайт о поиске поставщиков в Китае', a:'#3a1020', b:'#0f1530', cls:'with-phone',
    view:browser('img/v4/kit.jpg') + `<span class="mobile side"><img src="img/v4/kit-m.webp" alt="" loading="lazy"></span>`,
-   status:'Сделано', done:true, text:'Сайт о поиске поставщиков и сопровождении бизнеса в Китае.', link:'https://kitnavigator.pro/'},
+   status:'Сделано', done:true, task:'Обновить сайт компании, которая помогает бизнесу работать с Китаем: поиск поставщиков, переговоры, поездки.', did:['Полный редизайн: сайт сделан заново с нуля','Выстроила структуру: услуги, проекты, команда, контакты','Отдельные страницы услуг','Форма заявки, страницы согласия и политики обработки данных','Удобная версия для телефона','Подключила домен и хостинг, запустила сайт'], now:'Сайт работает на своём адресе: посетитель видит услуги и проекты и может оставить заявку.', link:'https://kitnavigator.pro/'},
   {name:'Новогодняя мастерская', what:'Лендинг с календарём, курсами, картинами и сертификатами', a:'#1d3b2c', b:'#6b4a1f', cls:'with-phone',
    view:browser('img/v4/masterskaya.webp') + `<span class="mobile side"><img src="img/v4/masterskaya-m.webp" alt="" loading="lazy"></span>`,
-   status:'Сделано', done:true, text:'Праздничная страница: календарь «Древоскоп 2027», курсы, картины и подарочные сертификаты. У каждого товара своя кнопка оплаты.', link:'https://lp.julialeus.ru/novogodnyaya-masterskaya/'},
+   status:'Сделано', done:true, task:'Собрать на одной странице все праздничные предложения и сделать так, чтобы их можно было купить.', did:['Структура страницы и оформление текстов','Праздничный дизайн с анимацией','Разделы: календарь, свечи, картины, матрёшка, сертификаты','Оформила подарочные сертификаты и добавила их в магазин','Кнопки покупки у товаров','Версия для телефона','Опубликовала на сайте клиента'], now:'Страница опубликована: можно выбрать подарок и перейти к покупке.', link:'https://lp.julialeus.ru/novogodnyaya-masterskaya/'},
   {name:'Древоскоп 2027', what:'Электронный календарь с оплатой', a:'#2b6a4c', b:'#0b1f16',
    view:browser('img/v4/drevoskop.webp'),
-   status:'Сделано', done:true, text:'Электронный календарь: три дня января открыты бесплатно, остальное после оплаты. Человек платит, и ему на почту приходит письмо со ссылкой.', link:'https://julialeus.ru/drevoskop2027/', linkText:'Открыть демо'},
+   status:'Сделано', done:true, task:'Сделать продукт, который человек покупает и открывает на телефоне. Всё было на мне: от идеи до продажи.', did:['Идея электронного календаря','Наполнение и оформление','Веб-версия для телефона и PDF','Бесплатное демо: три дня января','Добавила товар в магазин и настроила оплату','Настроила письмо: после оплаты приходит ссылка'], now:'Готовый цифровой продукт, который продаётся на сайте.', link:'https://julialeus.ru/drevoskop2027/', linkText:'Открыть демо'},
   {name:'Юлия Леус', what:'Сайт психолога и онлайн-школы', a:'#e7d9b8', b:'#4f7a52', cls:'with-phone',
    view:browser('img/v4/julia.webp') + `<span class="mobile side"><img src="img/v4/julia-m.webp" alt="" loading="lazy"></span>`,
-   status:'Сделано', done:true, text:'Был устаревший сайт, в котором трудно разобраться. Сделан новый: он удобен на телефоне и ведёт к курсам и записи.', link:'https://lp.julialeus.ru/'},
+   status:'Сделано', done:true, task:'Был устаревший сайт, в котором трудно разобраться.', did:['Новая главная страница с понятными направлениями','Страницы «Обо мне» и «Отзывы»','Добавила продукты и выстроила всю структуру','Настроила оплату и письма покупателям','Исправила открытие сайта с мобильного интернета','Версия для телефона'], now:'Новый сайт удобен на телефоне и ведёт к курсам и записи.', link:'https://lp.julialeus.ru/'},
   {name:'Studio Leus', what:'Этот сайт: дизайн, анимация и калькулятор', a:'#ff9c7c', b:'#5a2a86', view:browser('img/v9/studio-self.webp'),
-   status:'Мой сайт', text:'Сайт моей студии: живые примеры, калькулятор стоимости и сборщик сообщения.'}
+   status:'Мой сайт', task:'Показать мои услуги так, чтобы их можно было посмотреть и потрогать.', did:['Идея, структура и тексты','Дизайн и анимация','Живые примеры услуг','Калькулятор стоимости и сборщик сообщения','Подбор идей по профессии','Версии для телефона и компьютера'], now:'Вы сейчас на этом сайте.'}
 ];
 // цена null значит «индивидуально»
 const prices = [
@@ -1951,9 +1970,12 @@ const ideas = {
   'Другая сфера':['Сайт или страница со ссылками','Бот для записи и ответов','Свой цифровой продукт','Видео о вас или о продукте','Презентация для вашего дела','Расскажите о деле, и я предложу идеи']
 };
 const faq = [
-  ['Как проходит работа?','Знакомимся, обсуждаем решение, я разрабатываю и показываю, потом запускаем.'],
+  ['Как проходит работа?','Обсуждаем задачу и до начала работы согласуем стоимость и сроки. Делаю проект поэтапно: показываю промежуточные результаты, вы их согласуете, после этого запускаем.'],
   ['Сколько времени это займёт?','Всё индивидуально: от нескольких часов до 7 дней, в зависимости от масштаба и сложности проекта.'],
-  ['Как проходит оплата?','Сначала я готовлю черновой вариант и показываю его вам. Если всё нравится, вы оплачиваете работу, после этого проект уходит в запуск, и всё начинает работать.'],
+  ['Как проходит оплата?','Стоимость и сроки согласуем перед началом работы. Условия оплаты определяем индивидуально, в зависимости от объёма.'],
+  ['Поймёте ли вы мою идею?','Да. Расскажите обычными словами, техническое задание не нужно. Я уточню детали, предложу решение и до начала работы покажу, как его понимаю.'],
+  ['Что я получу в итоге?','Готовый и запущенный продукт: сайт, бота, видео или материал, которым можно пользоваться и который можно предлагать людям.'],
+  ['Можно обратиться ещё раз после запуска?','Конечно. Можно вернуться за доработкой или новым продуктом, а можно взять сайт и бота на сопровождение.'],
   ['Будет ли сопровождение?','Да. Сопровождение стоит 1 500 ₽ в месяц: проверяю, что сайт, формы заявок и бот работают, делаю мелкие правки текстов, цен и фото, слежу за обновлениями и резервными копиями, напоминаю о продлении домена и хостинга. Новые разделы и функции обсуждаем отдельно.']
 ];
 const parts = [['site','Сайты','о вас узнают и записываются'],['bot','Боты и автоматизация','отвечают и напоминают'],['video','Видео и презентации','рассказывают о вас'],['product','Продукты из ваших знаний','журнал, тетрадь, курс']];
@@ -2266,14 +2288,14 @@ const paint = () => {};
 
 /* ===== портфолио ===== */
 const shelf = $('#shelf');
-shelf.innerHTML = works.map((w, i) => `<button type="button" class="work" data-i="${i}" style="--a:${w.a};--b:${w.b}"><span class="card"><span class="view ${w.cls || ''}">${w.view}</span><span class="info"><b>${w.name}</b><span class="what">${w.what}</span>${w.money ? `<span class="money">${w.money}</span>` : ''}<span class="row2"><span class="status${w.done ? ' done' : ''}">${w.status}</span><span class="go">Подробнее</span></span></span></span></button>`).join('');
+shelf.innerHTML = works.map((w, i) => `<button type="button" class="work" data-i="${i}" style="--a:${w.a};--b:${w.b}"><span class="card"><span class="view ${w.cls || ''}">${w.view}</span><span class="info"><b>${w.name}</b><span class="what">${w.what}</span>${w.money ? `<span class="money">${w.money}</span>` : ''}<span class="row2"><span class="status${w.done ? ' done' : ''}">${w.status}</span><span class="go">Смотреть кейс</span></span></span></span></button>`).join('');
 const cases = $$('.work');
 shelf.addEventListener('click', e => {
   const card = e.target.closest('.work'); if (!card) return;
   const w = works[card.dataset.i];
   const pic = (w.view.match(/img\/v4\/[\w-]+\.(jpg|webp)/) || [])[0];
   $('#w-title').textContent = w.name;
-  $('#w-body').innerHTML = `${pic ? `<img class="dpic" src="${pic}" alt="">` : ''}<p>${w.text}</p><p style="margin-top:12px"><span class="status${w.done ? ' done' : ''}">${w.status}</span></p>${w.link ? `<p style="margin-top:16px"><a class="btn" href="${w.link}" target="_blank" rel="noopener">${w.linkText || 'Открыть сайт'}</a></p>` : ''}`;
+  $('#w-body').innerHTML = `${pic ? `<img class="dpic" src="${pic}" alt="">` : ''}<h4>Задача</h4><p>${w.task}</p><h4>Что я сделала</h4><ul class="did">${w.did.map(x => `<li>${icon('check')}<span>${x}</span></li>`).join('')}</ul><h4>Что получилось</h4><p>${w.now}</p><p style="margin-top:12px"><span class="status${w.done ? ' done' : ''}">${w.status}</span></p>${w.link ? `<p style="margin-top:16px"><a class="btn" href="${w.link}" target="_blank" rel="noopener">${w.linkText || 'Открыть сайт'}</a></p>` : ''}`;
   openDialog('d-work');
 });
 // на телефоне боковые карточки повёрнуты, средняя смотрит прямо
